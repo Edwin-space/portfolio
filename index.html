@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>유태성 · Service & Business Planning Portfolio</title>
+<meta name="description" content="플랫폼 서비스·사업 기획 리더 유태성의 포트폴리오 — 셀럽티비, 차세대 플랫폼 리뉴얼, IDC 인프라 사업관리">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+  :root{
+    --bg:#0B1220; --panel:#111A2E; --line:#22304D; --text:#E6ECF5; --muted:#93A3BD;
+    --accent:#4FD1C5; --accent2:#7AA2FF; --warn:#F6C177;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  nav b{letter-spacing:.02em}
+  nav ul{display:flex;gap:22px;list-style:none;font-size:14px}
+  nav ul a{color:var(--muted)} nav ul a:hover{color:var(--text)}
+  header.hero{padding:110px 0 80px;border-bottom:1px solid var(--line);background:radial-gradient(900px 400px at 80% 0%,rgba(79,209,197,.12),transparent 60%),radial-gradient(700px 400px at 0% 100%,rgba(122,162,255,.10),transparent 60%)}
+  .eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  h1{font-size:clamp(34px,5vw,56px);line-height:1.2;margin:16px 0 20px;font-weight:800;letter-spacing:-.02em}
+  h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:18px;color:var(--muted);max-width:720px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .stat strong{display:block;font-size:28px;font-weight:800;color:var(--text)}
+  .stat span{font-size:13px;color:var(--muted)}
+  section{padding:90px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:30px;font-weight:800;letter-spacing:-.01em;margin:10px 0 8px}
+  .sub{color:var(--muted);margin-bottom:36px}
+  .case{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:start}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+  .tag{font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+  .tag.on{border-color:rgba(79,209,197,.4);color:var(--accent)}
+  h3{font-size:16px;margin:22px 0 8px;color:var(--accent2)}
+  ul.list{list-style:none} ul.list li{position:relative;padding-left:16px;margin:6px 0;color:#CBD5E6;font-size:15px}
+  ul.list li::before{content:"";position:absolute;left:0;top:.75em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  .kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .kpi strong{font-size:24px;font-weight:800;display:block}
+  .kpi span{font-size:13px;color:var(--muted)}
+  .shot{margin-top:12px;border:1px dashed var(--line);border-radius:14px;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;color:var(--muted);font-size:14px;background:repeating-linear-gradient(45deg,transparent 0 12px,rgba(255,255,255,.015) 12px 24px);overflow:hidden}
+  .shot img{width:100%;height:100%;object-fit:cover}
+  .shot small{font-size:12px;opacity:.7}
+  .timeline{position:relative;margin-top:10px}
+  .tl{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--line)}
+  .tl time{color:var(--accent);font-weight:600;font-size:14px}
+  .tl b{display:block;margin-bottom:4px}
+  .tl p{color:var(--muted);font-size:14px}
+  .figma{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel)}
+  .figma iframe{width:100%;height:640px;border:0;display:block}
+  .figma-bar{display:flex;gap:8px;padding:12px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .figma-bar button{font:inherit;font-size:13px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+  .figma-bar button.active{background:var(--accent);color:#06231F;border-color:var(--accent);font-weight:700}
+  .note{font-size:13px;color:var(--warn);margin-top:12px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .badges{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:22px}
+  .badges figure{margin:0}.badges img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:10px;cursor:zoom-in;background:#fff}
+  .badges figcaption{font-size:12px;opacity:.75;margin-top:6px;line-height:1.4}
+  .press{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  .press li{display:grid;grid-template-columns:92px 1fr;gap:14px;padding:12px 16px;border:1px solid rgba(255,255,255,.08);border-radius:10px}
+  .press .d{font-size:12px;opacity:.6}.press a{color:inherit;text-decoration:none}.press a:hover{text-decoration:underline}
+  .press small{display:block;opacity:.6;margin-top:2px}
+  @media(max-width:900px){.badges{grid-template-columns:repeat(2,1fr)}}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card b{display:block;margin-bottom:6px}
+  .card p{font-size:14px;color:var(--muted)}
+  footer{padding:60px 0;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  @media(max-width:860px){
+    .case,.grid3,.grid2{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}
+    nav ul{display:none}.tl{grid-template-columns:1fr;gap:4px}.figma iframe{height:460px}
+  }
+  .tier{border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:18px;background:var(--panel)}
+  .tier.sub{margin-left:28px;border-left:3px solid var(--accent)}
+  .tier-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-left:28px}
+  .tier-grid .tier.sub{margin-left:0}
+  .tier-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+  .tier-head b{font-size:18px}
+  .lv{font-size:11px;font-weight:700;letter-spacing:.12em;padding:3px 8px;border-radius:6px;background:rgba(79,209,197,.15);color:var(--accent)}
+  .tier-desc{color:var(--muted);font-size:15px;margin-bottom:8px}
+  .fig{margin:16px 0 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+  .fig img{display:block;width:100%;height:auto;cursor:zoom-in}
+  .fig figcaption{background:var(--panel);color:var(--muted);font-size:12px;padding:8px 12px}
+  #lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out}
+  #lb img{max-width:94vw;max-height:92vh}
+  @media(max-width:860px){.tier.sub,.tier-grid{margin-left:0}.tier-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><b>YOO TAESUNG</b>
+  <ul><li><a href="#side">AI 프로젝트</a></li><li><a href="#internal">사내 시스템</a></li><li><a href="#erp">ERP·Space</a></li><li><a href="#renewal">플랫폼 리뉴얼</a></li><li><a href="#newbiz">신규사업</a></li><li><a href="#rink">RINK</a></li><li><a href="#brand">BI</a></li><li><a href="#celeb">셀럽티비</a></li><li><a href="#idc">IDC 사업관리</a></li><li><a href="#press">Press</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Service · Business Planning Portfolio</div>
+  <h1>인프라를 이해하는<br><em>플랫폼 서비스·사업 기획자</em></h1>
+  <p class="lead">IDC 2만여 대 서버 인프라 사업관리에서 시작해, 라이브 스트리밍 플랫폼 0→1 구축과 웹·앱 차세대 리뉴얼, 조직 리빌딩까지. 17년간 인프라와 서비스 양쪽에서 사업을 만들어 온 유태성입니다.</p>
+  <div class="stats">
+    <div class="stat"><strong>17년</strong><span>서비스·사업 기획 경력</span></div>
+    <div class="stat"><strong>20,000+</strong><span>IDC 호스팅 서버 관리 규모</span></div>
+    <div class="stat"><strong>30만 명</strong><span>아임셀럽 연평균 시청자</span></div>
+    <div class="stat"><strong>AI 1급</strong><span>인공지능(AI)전문가 자격 · 앱 직접 출시</span></div>
+  </div>
+</div></header>
+
+<!-- SIDE PROJECTS -->
+<section id="side"><div class="wrap">
+  <div class="eyebrow">Now · 2026 · AI-built Products</div>
+  <h2>개인 프로젝트 — AI 활용 개발로 직접 출시</h2>
+  <p class="sub">기획·UX·브랜딩부터 AI 코딩 도구 기반 개발, 스토어 출시까지 직접 주도</p>
+  <div class="case">
+    <div class="card">
+      <div class="meta" style="margin-top:0"><span class="tag on">iOS · Android · Web</span><span class="tag">생활 플랫폼</span><span class="tag">바이브코딩</span></div>
+      <b style="font-size:20px">글리움 Gleaum</b>
+      <p style="margin:6px 0 12px">연인·가족과 일정·지출을 선택적으로 공유하는 관계형 생활 플랫폼 — <a href="https://www.gleaum.com" target="_blank">gleaum.com</a> · <a href="https://apps.apple.com/kr/app/id6795727692" target="_blank">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.gleaum.app" target="_blank">Google Play</a></p>
+      <ul class="list">
+        <li>개인 데이터 기본 비공개 + 선택 항목만 공유(옵트인)</li>
+        <li>카카오 로그인 · 자녀 초대 · 보호자 동의 기반 권한 관리</li>
+        <li>기기 캘린더 연동 · 생체인증 · 푸시 알림</li>
+        <li>브랜드 아이덴티티(Gleam + 글 + -ium) · 로고 디자인 시스템</li>
+      </ul>
+      <div class="shot">글리움 앱 화면<small>assets/gleaum-1.png</small></div>
+    </div>
+    <div class="card">
+      <div class="meta" style="margin-top:0"><span class="tag on">iPhone · Apple Watch</span><span class="tag">피트니스</span><span class="tag">Private by default</span></div>
+      <b style="font-size:20px">에코 Echo</b>
+      <p style="margin:6px 0 12px">러닝·걷기·라이딩·등산 GPS 경로와 페이스를 기록하는 개인 운동 앱 — <a href="https://edwin-space.github.io/echo-space/" target="_blank">서비스 페이지</a> · <a href="https://apps.apple.com/kr/app/id6795827065" target="_blank">App Store</a></p>
+      <ul class="list">
+        <li>‘어제의 나와의 메아리’ — 같은 종목 최근 기록과 실시간 페이스 비교</li>
+        <li>기록은 기기에 저장, 순위·좋아요 없는 비경쟁 설계, GPX 내보내기</li>
+        <li>Apple Watch 단독 실행 · 잠금화면 라이브 액티비티 · 위젯</li>
+        <li>기상청 예보 · Apple 건강 앱 연동</li>
+      </ul>
+      <div class="shot">에코 앱 화면<small>assets/echo-1.png</small></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- CERTS -->
+<section id="certs"><div class="wrap">
+  <div class="eyebrow">Credentials · AI</div>
+  <h2>AI 자격 · 교육 이수</h2>
+  <p class="sub">2026년 취득 · 수료 — 검증 링크로 발급 여부 확인 가능</p>
+  <div class="grid3">
+    <div class="card"><b>Anthropic Claude Academy</b><p>Claude 101 · AI Fluency: Framework &amp; Foundations · Claude Code in Action · 2026.12</p><p style="margin-top:10px"><a href="https://academy.claude.com/verify/9d4da74d13f0a85b499a280808ded2d2" target="_blank">101</a> · <a href="https://academy.claude.com/verify/8fff1dffba1b7774eff9fd0dd6a0944e" target="_blank">AI Fluency</a> · <a href="https://academy.claude.com/verify/18eb4e64c96f1b0580c76aef1b482a5b" target="_blank">Claude Code</a></p></div>
+    <div class="card"><b>OpenAI Academy — Apply AI at Work Pathway</b><p>AI Foundations · Applied AI Foundations · Agents and Workflows · 2026.12</p><p style="margin-top:10px"><a href="https://oaiacademy.credential.net/e9be4f47-f7b8-4558-9886-94368ffa4441" target="_blank">검증</a></p></div>
+    <div class="card"><b>Google Skills</b><p>Introduction to Generative AI · Introduction to Large Language Models · Responsible AI: Applying AI Principles with Google Cloud · 2026.12</p></div>
+    <div class="card"><b>인공지능(AI)전문가 1급</b><p>한국자격검정평가진흥원 · 등록민간자격 · 2026.06</p></div>
+    <div class="card"><b>MCSE</b><p>Microsoft Certified Systems Engineer · 2008</p></div>
+    <div class="card"><b>한국방송통신대학교</b><p>미디어영상학과 재학 중 · 2026 –</p></div>
+  </div>
+  <div class="badges">
+    <figure class="fig"><img src="assets/certs/ai-expert-1.jpg" alt="인공지능(AI)전문가 1급 자격증"><figcaption>인공지능(AI)전문가 1급 · 2026.06</figcaption></figure>
+    <figure class="fig"><img src="assets/certs/openai-pathway.jpg" alt="OpenAI Academy Apply AI at Work Pathway 수료증"><figcaption>OpenAI Academy · Apply AI at Work · <a href="https://oaiacademy.credential.net/e9be4f47-f7b8-4558-9886-94368ffa4441" target="_blank">검증</a></figcaption></figure>
+    <figure class="fig"><img src="assets/certs/claude-101.jpg" alt="Claude 101 배지"><figcaption>Claude 101 · <a href="https://academy.claude.com/verify/9d4da74d13f0a85b499a280808ded2d2" target="_blank">검증</a></figcaption></figure>
+    <figure class="fig"><img src="assets/certs/ai-fluency.jpg" alt="AI Fluency 배지"><figcaption>AI Fluency · <a href="https://academy.claude.com/verify/8fff1dffba1b7774eff9fd0dd6a0944e" target="_blank">검증</a></figcaption></figure>
+    <figure class="fig"><img src="assets/certs/claude-code-in-action.jpg" alt="Claude Code in Action 배지"><figcaption>Claude Code in Action · <a href="https://academy.claude.com/verify/18eb4e64c96f1b0580c76aef1b482a5b" target="_blank">검증</a></figcaption></figure>
+  </div>
+</div></section>
+
+<!-- CASE : INTERNAL SYSTEMS -->
+<section id="internal"><div class="wrap">
+  <div class="eyebrow">Case 01 · 2026 · 최근 프로젝트</div>
+  <h2>사내 업무 시스템 직접 구축 — service-adm · file-place · EPMS</h2>
+  <p class="sub">개발 리소스를 기다리지 않고, 기획자가 AI 코딩 도구로 직접 만들어 바로 운용한 내부 서비스</p>
+
+  <div class="tier">
+    <div class="tier-head"><span class="lv">WHY</span><b>왜 필요했나</b></div>
+    <ul class="list">
+      <li>기획 → 개발 요청 → 개발 → 검수 → 운영 반영까지 거치는 리드타임이 길어, 당장 필요한 내부 업무 도구의 도입이 계속 지연</li>
+      <li>개발 리소스는 서비스 본체(플랫폼·앱)에 우선 배정 → 내부 도구는 후순위로 밀리는 구조</li>
+      <li>외부 유료 SaaS로 대체하면 월 구독 비용과 데이터 외부 반출 부담 발생</li>
+    </ul>
+  </div>
+
+  <div class="tier sub">
+    <div class="tier-head"><span class="lv">HOW</span><b>그래서 이렇게 구축</b></div>
+    <ul class="list">
+      <li><b>문서 우선</b> — 기획서·기능정의서를 먼저 확정하고, SECURITY.md(보안 체크리스트)·DESIGN.md(shadcn/ui 단일 컴포넌트 규칙)를 개발 기준으로 고정</li>
+      <li><b>AI 코딩 도구로 직접 개발</b> — 사내 Synology NAS를 인프라로, Docker 기반 서비스로 구축</li>
+      <li><b>즉시 사내 운용</b> — 검수와 운영을 기획자가 직접 수행, 피드백을 바로 반영하는 짧은 개선 주기</li>
+    </ul>
+  </div>
+
+  <div class="grid3" style="margin-top:18px">
+    <div class="card"><b>file-place</b><p style="margin:6px 0 10px">내·외부 영상·파일 보안 공유 서비스</p>
+      <ul class="list"><li>초대 기반 가입 (24시간 일회성 토큰)</li><li>로그인 + 공유별 비밀번호 2단계 다운로드 보안</li><li>비회원 일회성 링크, 보안 로그·IP 차단</li><li>기능 단위 관리자 권한(RBAC), 휴지통 보관기간 정책</li></ul></div>
+    <div class="card"><b>EPMS</b><p style="margin:6px 0 10px">ENM Multi-platform Media Upload System</p>
+      <ul class="list"><li>YouTube · Instagram · Facebook · TikTok 다중 업로드</li><li>유료 SaaS(Sprout Social, 월 $249~499) 대체</li><li>유료 API가 필요한 채널(X)은 UI만 구성해 비용 통제</li><li>오픈소스 코어(Postiz) + NAS·Docker</li></ul></div>
+    <div class="card"><b>service-adm</b><p style="margin:6px 0 10px">[서비스 운영 관리자 — 설명 확인 필요]</p>
+      <ul class="list"><li>[주요 기능 1]</li><li>[주요 기능 2]</li><li>[도입 효과]</li></ul></div>
+  </div>
+</div></section>
+
+<!-- CASE : GROUPWARE POC -->
+<section id="erp"><div class="wrap">
+  <div class="eyebrow">Case 02 · 2026 · 비용 절감 제안용 PoC</div>
+  <h2>그룹웨어 내재화 PoC — 다우오피스 대체 사내 ERP · Space</h2>
+  <p class="sub">비용 절감을 말로 제안하는 대신, 동작하는 대체 시스템을 먼저 만들어 실현 가능성을 확인</p>
+
+  <div class="tier">
+    <div class="tier-head"><span class="lv">WHY</span><b>왜 시작했나</b></div>
+    <ul class="list">
+      <li>사내 그룹웨어를 외부 서비스(다우오피스)로 구독 중 → 매년 고정 비용 발생</li>
+      <li>"내재화하면 줄일 수 있다"는 제안은 실현 가능성이 보이지 않으면 설득력이 약함</li>
+      <li>그래서 경영진 공식 제안에 앞서, 실제 동작하는 대체 시스템을 먼저 구축하는 방식을 선택</li>
+    </ul>
+  </div>
+
+  <div class="tier sub">
+    <div class="tier-head"><span class="lv">BUILD</span><b>사내 ERP 직접 구축</b></div>
+    <ul class="list">
+      <li>그룹웨어 대체를 전제로 한 사내 ERP를 AI 코딩 도구로 직접 구축 (사내 인프라 운영)</li>
+      <li>현재 상태: 서비스 구축 완료, 경영진 공식 제안 전 단계</li>
+    </ul>
+  </div>
+
+  <div class="tier sub">
+    <div class="tier-head"><span class="lv">OPERATE</span><b>Space — 프로젝트 관리 모듈 분리 운영</b></div>
+    <ul class="list">
+      <li>ERP 중 프로젝트 관리 영역을 <b>Space</b>로 별도 구성</li>
+      <li>사내 프로젝트 관리 도구로 <b>실사용 중</b> → 대체 시스템이 실제 업무에 쓰일 수 있음을 운영으로 검증</li>
+    </ul>
+  </div>
+</div></section>
+
+<!-- CASE 1 : PLATFORM RENEWAL PROGRAM -->
+<section id="renewal"><div class="wrap">
+  <div class="eyebrow">Case 03 · 2022.09 – 2024.04 · 핵심 프로젝트</div>
+  <h2>팝콘티비 플랫폼 전면 리뉴얼 프로그램</h2>
+  <p class="sub">연간 플랫폼 실행 계획 수립부터 웹·앱 전면 개편, 운영 정책·플로우까지 — 상위 계획에서 하위 실행으로 이어진 구조</p>
+
+  <div class="tier">
+    <div class="tier-head"><span class="lv">PLAN</span><b>2023 Platform Action Planning</b><span class="tag on">1인 수립</span><span class="tag">2023.01</span></div>
+    <p class="tier-desc">2023년 플랫폼 서비스·사업 실행 계획을 전체 구성부터 일정까지 1인으로 수립하고 임직원 대상 브리핑 진행</p>
+    <ul class="list">
+      <li>3개 프로젝트 축 정의 — P-web Renewal · Application Renewal · Business</li>
+      <li>플랫폼 유형별 트랙 — WEB Front · Backoffice · C.P · PC Application · M Application</li>
+      <li>기획 → 디자인 → 개발 → 검증 → 수정/보완 → 배포 6단계 표준 프로세스로 2023.1Q ~ 2024.1Q 로드맵 구성</li>
+      <li>앱 리뉴얼 1·2차, ASP 웹·앱 리뉴얼, 팝캐스터(송출 앱/PC) 리뉴얼, 백오피스(C.P Admin 신규 · 내부 관리자 리뉴얼), 결제 시스템 교체·앱마켓별 운영 버전 차별화 등 과제 배치</li>
+      <li>DB 이슈 과제(정산 자동화·환전율 정책·ASP 아이템 지급)는 리스크 구간으로 분리 관리</li>
+    </ul>
+    <figure class="fig"><img src="assets/figma/action_plan.jpg" alt="2023 Platform action planning 로드맵"><figcaption>2023 Platform Action Planning — 분기별 로드맵 (FigJam)</figcaption></figure>
+  </div>
+
+  <div class="tier sub">
+    <div class="tier-head"><span class="lv">PLAN</span><b>Mobile Application Upgrade Plan</b><span class="tag on">작성</span><span class="tag">2022.09 v0.1</span></div>
+    <ul class="list">
+      <li>AOS 전면 개편 Phase 1(메인·GNB·라이브·VOD·리스트) → Phase 2, iOS 전면 개편 1·2차(AOS 기반 베리에이션)</li>
+      <li>Google · Onestore 인앱 결제 정책/가이드 수립 → 서비스 기획 범위에 통합</li>
+      <li>차단·신고·숨김 기능 고도화 등 기능 업데이트를 2022.3Q ~ 2023.3Q 스프린트로 배치</li>
+    </ul>
+    <figure class="fig"><img src="assets/figma/ma_plan.jpg" alt="Mobile Application Upgrade Plan"><figcaption>Mobile Application Upgrade Plan — 스프린트 계획 (FigJam)</figcaption></figure>
+  </div>
+
+  <div class="tier-grid">
+    <div class="tier sub">
+      <div class="tier-head"><span class="lv">BUILD</span><b>[PW/MW] Website Upgrade</b><span class="tag on">기획 주도</span></div>
+      <ul class="list">
+        <li>공통 구성·정책(V1.0.1) · GNB/LNB/Footer 정의</li>
+        <li>PC 웹 화면정의서 V1.0.1, 모바일 웹·태블릿 화면정의서</li>
+        <li>외주 개발 작업물과 기획서 싱크 → 서비스 품질 검증까지 연결</li>
+      </ul>
+      <figure class="fig"><img src="assets/figma/web_cover.jpg" alt="Website Upgrade 기획서"></figure>
+    </div>
+    <div class="tier sub">
+      <div class="tier-head"><span class="lv">BUILD</span><b>[APP] Application Upgrade</b><span class="tag on">기획 주도</span></div>
+      <ul class="list">
+        <li>화면정의서 Description · 2차 개발 · 태블릿 &amp; 2차 업데이트</li>
+        <li>모바일 디자인 작업 · 스타일 가이드 · 앱 가이드 화면</li>
+        <li>문서 · 와이어프레임 · 디자인 · 프로토타입 전 단계 커버</li>
+      </ul>
+      <figure class="fig"><img src="assets/figma/app_cover.jpg" alt="Application Upgrade 기획서"></figure>
+    </div>
+  </div>
+  <figure class="fig"><img src="assets/figma/app_styleguide.jpg" alt="Application 스타일 가이드"><figcaption>Application Upgrade — Style guide (컬러·입력·아이콘·컴포넌트)</figcaption></figure>
+
+  <div class="tier sub">
+    <div class="tier-head"><span class="lv">OPERATE</span><b>연결 운영 업무</b></div>
+    <ul class="list">
+      <li>리뉴얼 서비스 운영 시나리오 · 2023 하반기 서비스 변경안</li>
+      <li>Application 운영 Flow · M Application Pay System Flow (결제·서비스 플로우)</li>
+      <li>[정책] 기획서 가이드 — 팀 기획서 작성 표준화</li>
+    </ul>
+  </div>
+</div></section>
+
+<!-- CASE 2 : NEW BUSINESS -->
+<section id="newbiz"><div class="wrap">
+  <div class="eyebrow">Case 04 · 2023 – 2026 · 신규 사업 · 신규 서비스</div>
+  <h2>신규 사업 · 서비스 기획</h2>
+  <p class="sub">사업계획서부터 앱 · 관리자 시스템까지 직접 기획</p>
+  <div class="grid3">
+    <div class="card"><figure class="fig" style="margin:0 0 14px"><img src="assets/figma/agent_cover.jpg" alt="에이전트 플레이스"></figure><b>에이전트 플레이스 (구 파트너 플레이스)</b><p>2026.02 – · 에이전트 / 관리자 / 프론트 3개 영역 화면정의서(V1.0.4)와 정책·디자인 설계. 파트너 에이전트 관리 B2B 웹 시스템</p></div>
+    <div class="card"><figure class="fig" style="margin:0 0 14px"><img src="assets/figma/shortform_cover.jpg" alt="숏폼 사업계획서"></figure><b>숏폼 사업계획서 · 숏폼 앱 1·2차</b><p>2024.10 · 사업 개요 · 시장 규모 · 소비 트렌드 · 경쟁 분석 · 서비스 개요 · 수익 모델 · 마케팅 · 로드맵까지 사업계획 수립 후 앱 기획 1·2차 진행</p></div>
+    <div class="card"><figure class="fig" style="margin:0 0 14px"><img src="assets/figma/vvogue_cover.jpg" alt="뽀그 VVOGUE"></figure><b>영상/화보 서비스 앱 — 뽀그(VVOGUE)</b><p>2023.07 · 앱 화면기획안(v1.0.7까지 7차 개정) · 관리자(ADM) 화면기획 · 앱 디자인 · 로고 및 마켓 등록 이미지</p></div>
+  </div>
+  <figure class="fig" style="margin-top:18px"><img src="assets/figma/shortform_plan.jpg" alt="숏폼 사업계획서 구성"><figcaption>숏폼 사업계획서 v1.0.1 — 전체 구성</figcaption></figure>
+</div></section>
+
+<!-- CASE 3 : RINK -->
+<section id="rink"><div class="wrap">
+  <div class="eyebrow">Case 05 · 2022.11 – 2023.07 · 파트너 통합 플랫폼</div>
+  <h2>RINK — AOS/iOS 통합 어플리케이션</h2>
+  <p class="sub">제휴 파트너사(ASP) 서비스 150여 개에 일관된 서비스 경험을 제공하기 위한 One-build Multi-platform 통합 앱</p>
+  <div class="case">
+    <div>
+      <div class="meta"><span class="tag on">기획 주도</span><span class="tag">통합 로그인</span><span class="tag">마켓별 정책</span></div>
+      <ul class="list">
+        <li>마켓마다 다른 버전·기능·UI로 운영되던 앱을 <b>하나의 빌드</b>로 통합, 마켓 정책별로 기능만 제한하는 구조로 전환</li>
+        <li>Google Play · Onestore · App Store · Enterprise 버전별 결제 수단·콘텐츠 노출 정책 분기 설계</li>
+        <li>파트너 선택 → 파트너별 로그인 · 아이디/비밀번호 찾기 · 본인인증까지 <b>통합 로그인 플로우</b> 설계</li>
+        <li>1차 통합 대상 24개 파트너(2022.12 기준) → 파트너 확장 구조 확보</li>
+        <li>연결 업무: 린크 소개 페이지 · ASP 웹 리뉴얼 적용 · 셀럽티비 App Upgrade/웹 리뉴얼</li>
+      </ul>
+    </div>
+    <div><figure class="fig" style="margin:0"><img src="assets/figma/rink_cover.jpg" alt="RINK 통합 앱 기획서"></figure></div>
+  </div>
+  <figure class="fig"><img src="assets/figma/rink_flow.jpg" alt="RINK 통합 로그인 플로우"><figcaption>통합 서비스 앱 입장/로그인 FLOW</figcaption></figure>
+</div></section>
+
+<!-- CASE 4 : BRAND -->
+<section id="brand"><div class="wrap">
+  <div class="eyebrow">Case 06 · 2023 – 2024 · 팀 리딩</div>
+  <h2>브랜드 리뉴얼 — 팝콘티비 BI · 팝캐스터 BI</h2>
+  <p class="sub">UXLab 디자인 파트를 리딩해 BI 시안 → 최종안 → 가이드라인 → 스플래시 모션까지 진행</p>
+  <div class="grid3">
+    <figure class="fig" style="margin:0"><img src="assets/figma/bi_logo.jpg" alt="팝콘티비 BI 로고"><figcaption>BRAND LOGO</figcaption></figure>
+    <figure class="fig" style="margin:0"><img src="assets/figma/bi_concept.jpg" alt="브랜드 컨셉"><figcaption>BRAND CONCEPT — 방송자와 시청자를 잇는 통로</figcaption></figure>
+    <figure class="fig" style="margin:0"><img src="assets/figma/bi_palette.jpg" alt="컬러 팔레트"><figcaption>COLOR PALETTE</figcaption></figure>
+  </div>
+  <ul class="list" style="margin-top:18px">
+    <li>팝콘티비 BI 리브랜딩(2023.04) · POPKONTV Brand Guidelines Ver.2023.01</li>
+    <li>팝캐스터 BI 리뉴얼(2024.07) · 서비스 로고 통합</li>
+  </ul>
+</div></section>
+
+<!-- CASE 5 : ISMS -->
+<section id="isms"><div class="wrap">
+  <div class="eyebrow">Case 07 · 2022.06 · 규제 대응</div>
+  <h2>팝콘티비 v1 ISMS 이슈 대응</h2>
+  <div class="case">
+    <div>
+      <ul class="list">
+        <li>ISMS 인증 의무 대상 기업 전환에 따른 웹 서비스 대응 기획</li>
+        <li>화면정의서 Description v1.0.0 → v1.0.2 개정으로 보안·개인정보 요구사항 반영</li>
+        <li>이후 개인정보 처리방침 변경 · 불법촬영물 유통방지 조치 등 규제 대응 기획으로 확장</li>
+      </ul>
+    </div>
+    <div><figure class="fig" style="margin:0"><img src="assets/figma/isms_cover.jpg" alt="ISMS 이슈대응 기획서"></figure></div>
+  </div>
+</div></section>
+
+<!-- CASE 1 : CELEB TV -->
+<section id="celeb"><div class="wrap">
+  <div class="eyebrow">Case 08 · 2016.10 – 2020.01</div>
+  <h2>셀럽티비 — K-POP 라이브 스트리밍 플랫폼 0→1</h2>
+  <p class="sub">아이돌·연예인 기반 실시간 방송 플랫폼을 기획 단계부터 구축하고, 네이버 VLIVE 파트너십과 오프라인 공연 중계로 사업을 확장</p>
+  <div class="case">
+    <div>
+      <div class="meta"><span class="tag on">서비스 기획 총괄</span><span class="tag">0→1 구축</span><span class="tag">콘텐츠 기획</span><span class="tag">파트너십</span></div>
+      <h3>Problem</h3>
+      <ul class="list"><li>일반 BJ 중심 플랫폼에서 연예인·아이돌 IP 기반 신규 버티컬 필요</li><li>팬덤 트래픽을 자사 플랫폼과 외부 채널(VLIVE)에 동시에 확보해야 하는 구조</li></ul>
+      <h3>What I did</h3>
+      <ul class="list">
+        <li>서비스 구조·콘텐츠 편성·수익 모델 설계 및 플랫폼 구축 총괄</li>
+        <li>네이버 VLIVE <b>최초 파트너 채널</b> 개설 및 파트너 운영</li>
+        <li>오리지널 라이브 프로그램 2종 <b>‘아임셀럽’·‘라이브데이’</b> 기획 — 자체 플랫폼 + V라이브·유튜브·페이스북·네이버TV 동시 송출</li>
+        <li>2019 펩시 콘서트, K월드페스타 온/오프라인 현장 생중계 총괄</li>
+        <li>오리지널 예능 ‘일단같이가’ 제작 (TV조선 방영, 티빙 서비스)</li>
+      </ul>
+    </div>
+    <div>
+      <div class="kpis">
+        <div class="kpi"><strong>30만 명</strong><span>아임셀럽 연평균 시청자</span></div>
+        <div class="kpi"><strong>+150%</strong><span>공연 중계 매출 (전년 대비)</span></div>
+        <div class="kpi"><strong>최초</strong><span>네이버 VLIVE 파트너 채널</span></div>
+        <div class="kpi"><strong>TV · OTT</strong><span>오리지널 예능 방영·서비스</span></div>
+      </div>
+      <div class="shot">셀럽티비 서비스 화면 / 방송 캡처<small>assets/celeb-1.jpg</small></div>
+    </div>
+  </div>
+  <div class="grid2" style="margin-top:22px">
+    <div class="card"><b>아임셀럽 (I'm Celeb)</b><p style="margin:6px 0 10px">퍼네이션(Fun+Donation) 라이브 웹예능 · 2018~2019</p>
+      <ul class="list"><li>시청자가 선물한 후원 아이템 ‘럽(Luv)’ 수익 일부를 출연 셀럽 이름으로 기부하는 구조 설계</li><li>강남 자체 스튜디오 생방송, 셀럽TMI·셀럽계모임·덕.행.시·랜덤댄스 등 고정 코너 포맷</li><li>레드벨벳·마마무·위키미키·온앤오프 등 출연, 채팅 참여자 대상 이벤트로 자체 플랫폼 유입 유도</li><li>자체 플랫폼 + V라이브·유튜브·페이스북·네이버TV 멀티채널 송출</li></ul></div>
+    <div class="card"><b>라이브데이 (LIVE DAY)</b><p style="margin:6px 0 10px">뮤직 토크쇼 · 2018.05 오픈 · <span style="color:var(--accent)">네이버 제작정보 기획 크레딧 등재</span></p>
+      <ul class="list"><li>오프라인 공연 + 셀럽티비 생중계 결합형 라이브 공연 프로그램 기획</li><li>올림픽공원 뮤즈라이브홀, KT&amp;G 상상마당 등 공연장 회차 운영 (월간·시즌 특집 편성)</li><li>아임셀럽 MC를 라이브데이 진행에 연계 — 프로그램 간 IP·출연진 순환 구조</li><li>셀럽티비·네이버TV·페이스북·유튜브 채널 배포</li></ul>
+      <figure class="fig" style="margin:14px 0 0"><img src="assets/liveday_credit.jpg" alt="네이버 검색 라이브데이 기본정보 - 기획 크레딧" style="width:100%;border-radius:10px;cursor:zoom-in" class="zoom"><figcaption style="font-size:12px;opacity:.6;margin-top:6px">네이버 검색 ‘라이브데이’ 기본정보 — 제작진 기획 크레딧</figcaption></figure></div>
+  </div>
+</div></section>
+
+<!-- CASE 3 : IDC -->
+<section id="idc"><div class="wrap">
+  <div class="eyebrow">Case 09 · 2007.07 – 2011.04 · 한와이어리스(인터넷제국)</div>
+  <h2>IDC 사업관리 · 장비 도입 기준 수립</h2>
+  <p class="sub">코스닥 상장 서버호스팅 사업자에서 2만여 대 규모 인프라의 사업관리와 장비 도입 의사결정을 지원</p>
+  <div class="grid3">
+    <div class="card"><b>IDC 사업관리</b><p>분당 센터·논현 IDC 거점 서버 운영 현황 관리, 상면·전력·회선 사용 현황 기반 수용 계획</p></div>
+    <div class="card"><b>장비 도입 기준 · BMT</b><p>성능·전력·랙 밀도·유지보수·단가 평가 항목 정의, 벤더 BMT 및 결과 리포트</p></div>
+    <div class="card"><b>자산 · 영업 지원</b><p>장비 재고 자산 이력 관리, 국제 서버호스팅·DDoS 부가 서비스 기획 및 영업 지원</p></div>
+  </div>
+</div></section>
+
+<!-- OTHER -->
+<section><div class="wrap">
+  <div class="eyebrow">Also</div>
+  <h2>신규 사업 · 마케팅</h2>
+  <div class="grid3" style="margin-top:28px">
+    <div class="card"><b>CPA · LTV 마케팅</b><p>3분기 신규 가입자 34%(123,881명) 증가, 4분기 매출 6.9% 추가 상승</p></div>
+    <div class="card"><b>바이오 자회사 설립</b><p>루카에이아이셀 설립·협력 주도, 프로덕트 라인업·온오프라인 연계 구조 기획</p></div>
+    <div class="card"><b>투자형 사업</b><p>뮤지컬 ‘여명의 눈동자’(KT 공동 투자), 송도 맥주페스티벌, K월드페스타</p></div>
+  </div>
+</div></section>
+
+<!-- PRESS -->
+<section id="press"><div class="wrap">
+  <div class="eyebrow">Press · Records</div>
+  <h2>보도 · 공개 기록</h2>
+  <p class="sub">참여 서비스·프로그램 관련 언론 보도와 공개 기록 (외부 링크)</p>
+  <ul class="press">
+    <li><span class="d">2018.06</span><a href="https://news.nate.com/view/20180628n46260" target="_blank">셀럽티비 '라이브데이' 콘서트, 올림픽홀 뮤즈라이브 개최·셀럽티비 생중계<small>시크뉴스 · 라이브데이</small></a></li>
+    <li><span class="d">2018.07</span><a href="https://news.nate.com/view/20180727n01367" target="_blank">더이앤엠 실시간 방송 플랫폼 셀럽티비의 뮤직 토크쇼 '라이브데이'<small>티브이데일리 · 라이브데이</small></a></li>
+    <li><span class="d">2018.08</span><a href="https://news.nate.com/view/20180809n39335" target="_blank">셀럽티비 웹예능 '아임 셀럽' 생방송 — 퍼네이션(럽 수익 기부) 프로그램<small>시크뉴스 · 아임셀럽</small></a></li>
+    <li><span class="d">2018.10</span><a href="https://news.nate.com/view/20181025n46676" target="_blank">'라이브데이' KT&amp;G 상상마당 회차, 셀럽티비·V라이브 동시 송출<small>티브이데일리 · 라이브데이</small></a></li>
+    <li><span class="d">2019.03</span><a href="https://www.xportsnews.com/article/1094806" target="_blank">셀럽티비 '아임셀럽' — 멀티채널(옥수수·V라이브·유튜브·페이스북·네이버TV) 송출<small>엑스포츠뉴스 · 아임셀럽</small></a></li>
+    <li><span class="d">2019.05</span><a href="https://www.tenasia.co.kr/article/2019051767614" target="_blank">TV조선 × 웹예능 셀럽티비 여행 예능 '일단 같이 가' 제작발표회<small>텐아시아 · 일단 같이 가</small></a></li>
+    <li><span class="d">2019.08</span><a href="https://dealsite.co.kr/articles/51350" target="_blank">THE E&amp;M, 中 바이두와 콘텐츠 공급 계약 — 셀럽TV 통해 K-POP 콘텐츠 제작<small>딜사이트 · 셀럽티비</small></a></li>
+    <li><span class="d">2019.08</span><a href="https://newspim.com/news/view/20190805000097" target="_blank">'2019 케이월드 페스타' 프로그램에 셀럽티비 라이브쇼 편성<small>뉴스핌 · K월드페스타</small></a></li>
+    <li><span class="d">2018~</span><a href="https://www.youtube.com/playlist?list=PLYThk48tOKa5FpDyIYzVWmUcduSDyUNFJ" target="_blank">셀럽티비 공식 YouTube 재생목록 — 라이브데이 Replay 등<small>YouTube · Celuv.TV</small></a></li>
+    <li><span class="d">2012.09</span><a href="https://www.gamemeca.com/view.php?gid=103784" target="_blank">PlayG 웹RPG '청산별곡' 정식 서비스 후 3번째 서버 '운무' 오픈<small>게임메카 · 에프앤커머스</small></a></li>
+    <li><span class="d">2012.09</span><a href="https://www.gamemeca.com/view.php?gid=103956" target="_blank">'청산별곡' 신서버 2개 추가 증설 — 회원 가입자 증가<small>게임메카 · 에프앤커머스</small></a></li>
+  </ul>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+  <div><b style="color:var(--text)">유태성</b> · 플랫폼 서비스·사업 기획</div>
+  <div>한국방송통신대학교 미디어영상학과 재학 · pas****@naver.com · <a href="resume.pdf">이력서 PDF</a></div>
+</div></footer>
+
+<div id="lb"><img></div>
+<script>
+document.querySelectorAll('.fig img').forEach(i=>i.onclick=()=>{const l=document.getElementById('lb');l.querySelector('img').src=i.src;l.style.display='flex';});
+document.getElementById('lb').onclick=e=>e.currentTarget.style.display='none';
+</script>
+</body>
+</html>

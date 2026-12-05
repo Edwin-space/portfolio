@@ -1,17 +1,13 @@
-# 유태성 포트폴리오 (GitHub Pages)
+# 유태성 Yoo Taesung — Portfolio
 
-## 배포 순서
-1. GitHub에서 새 저장소 생성 — 이름 `portfolio` (또는 `edwin-space.github.io`)
-2. 이 폴더의 파일 전체 업로드 (`index.html`, `assets/`, `resume.pdf`)
-3. 저장소 **Settings → Pages → Source: Deploy from a branch → `main` / root** 저장
-4. 1~2분 후 접속: `https://edwin-space.github.io/portfolio/`
+서비스·사업 기획 리더 포트폴리오 (17년+ · 플랫폼 기획 · UX · IDC 사업관리 · AI 활용 제품 개발)
 
-## 채워 넣을 것
-- `assets/celeb-1.jpg`, `assets/celeb-2.jpg` — 셀럽티비 화면·방송 캡처 (16:10 권장)
-- `index.html` 하단 `FIGMA` 배열 — 포트폴리오용 Figma 사본 링크 (View only 공개)
-- `resume.pdf` — 제안 이력서 PDF
-- 푸터·이력서의 이메일/연락처 실제 값
+**Site:** https://edwin-space.github.io/portfolio/
 
-## 주의
-- 사내 Figma 원본 링크 공개 금지 → 민감 정보 제거한 사본으로 연결
-- 성인 대상 서비스 화면은 포트폴리오에 노출하지 않고 구조·UI 컴포넌트 위주로 구성
+- 사내 업무 시스템 직접 구축 (file-place · EPMS · service-adm) / 그룹웨어 대체 ERP · Space
+- 차세대 플랫폼 전면 리뉴얼 프로그램 · RINK 통합 앱 · 신규 사업 기획
+- 셀럽티비 0→1 구축 · 아임셀럽 · 라이브데이
+- IDC 사업관리 · 2센터 이중화
+- AI 자격 · 교육: 인공지능(AI)전문가 1급, Anthropic · OpenAI · Google AI 과정
+
+© Yoo Taesung. 포트폴리오 내 회사 자료는 업무 이해를 돕기 위한 일부 요약 이미지이며 무단 재사용을 금합니다.

@@ -267,7 +267,7 @@ details.acc[open] summary::after{transform:rotate(45deg)}
 @media (max-width:960px){.launch{grid-template-columns:1fr}.browser .scr{height:420px;overflow-y:auto}.browser:hover .scr img{transform:none}}
 
 /* story */
-.story{height:560vh}
+.story{height:460vh}
 .stage{position:sticky;top:0;height:100vh;overflow:hidden}
 .scene{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:56px;padding:64px max(24px,calc((100vw - 1160px)/2)) 0;opacity:0;visibility:hidden;will-change:opacity}
 .scene.vis{visibility:visible}
@@ -305,7 +305,7 @@ details.acc[open] summary::after{transform:rotate(45deg)}
 .sdots button::before{content:"";width:8px;height:8px;border-radius:50%;border:1.5px solid currentColor;transition:all .3s}
 .sdots button.on{color:var(--acc)}.sdots button.on::before{background:currentColor;transform:scale(1.3)}
 .shint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:10px;letter-spacing:.3em;color:var(--muted)}
-@media (max-width:960px){.story{height:520vh}.scene{grid-template-columns:1fr;gap:18px;padding-top:84px;align-content:center}.sv{height:38vh}.syr{font-size:84px}.st p{display:none}.sdots{right:10px}.sdots button{font-size:0;gap:0}.bscr{height:30vh}}
+@media (max-width:960px){.story{height:440vh}.scene{grid-template-columns:1fr;gap:18px;padding-top:84px;align-content:center}.sv{height:38vh}.syr{font-size:84px}.st p{display:none}.sdots{right:10px}.sdots button{font-size:0;gap:0}.bscr{height:30vh}}
 /* press */
 .press{list-style:none;border-top:1px solid var(--line)}
 .press li a{display:grid;grid-template-columns:110px 1fr auto;gap:20px;align-items:center;padding:18px 6px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .25s,padding .25s}
@@ -820,24 +820,26 @@ function story(){
   const t=sc.querySelector('.st'),v=sc.querySelector('.sv');
   t.style.transform=`translateY(${d*-90}px)`; v.style.transform=`translateY(${d*-40}px) scale(${1-ad*.08})`;
   const L=clamp(d+.5); // 0..1 local progress inside scene
-  if(i===0){const k=Math.round(clamp(L*1.3)*rackCells.length);rackCells.forEach((c,j)=>c.classList.toggle('on',j<k));rn.textContent=Math.round(clamp(L*1.3)*20000).toLocaleString()}
-  if(i===1){sc.querySelectorAll('.fc').forEach((c,j)=>{const s=(j-1);c.style.transform=`translate(${s*clamp(L*1.4)*46}px,${s*clamp(L*1.4)*58}px) rotate(${s*clamp(L*1.4)*7}deg)`;c.style.zIndex=3-Math.abs(s)})}
+  if(i===0){const q=clamp(L*2);const k=Math.round(q*rackCells.length);rackCells.forEach((c,j)=>c.classList.toggle('on',j<k));rn.textContent=Math.round(q*20000).toLocaleString()}
+  if(i===1){sc.querySelectorAll('.fc').forEach((c,j)=>{const s=(j-1);c.style.transform=`translate(${s*clamp(L*2)*46}px,${s*clamp(L*2)*58}px) rotate(${s*clamp(L*2)*7}deg)`;c.style.zIndex=3-Math.abs(s)})}
   if(i===2){const im=sc.querySelector('[data-scrub]'),box=im.parentElement;const max=im.offsetHeight-box.offsetHeight;im.style.transform=`translateY(${-clamp(L)*Math.max(0,max)}px)`}
-  if(i===3){sc.querySelector('.d1').style.transform=`translateY(${(1-L)*40}px) rotate(${(1-L)*-3}deg)`;sc.querySelector('.d2').style.transform=`translate(${(1-clamp(L*1.3))*120}px,${(1-L)*60}px) rotate(${(1-L)*4}deg)`}
-  if(i===4){const q=clamp(L*1.3);[['.p1',-1],['.p2',0],['.p3',1]].forEach(([c,s])=>{sc.querySelector(c).style.transform=`translate(calc(-50% + ${s*q*125}%),calc(-50% + ${Math.abs(s)*q*8}%)) rotate(${s*q*9}deg)`})}
+  if(i===3){sc.querySelector('.d1').style.transform=`translateY(${(1-L)*40}px) rotate(${(1-L)*-3}deg)`;sc.querySelector('.d2').style.transform=`translate(${(1-clamp(L*2))*120}px,${(1-L)*60}px) rotate(${(1-L)*4}deg)`}
+  if(i===4){const q=clamp(L*2);[['.p1',-1],['.p2',0],['.p3',1]].forEach(([c,s])=>{sc.querySelector(c).style.transform=`translate(calc(-50% + ${s*q*125}%),calc(-50% + ${Math.abs(s)*q*8}%)) rotate(${s*q*9}deg)`})}
  });
  dots.forEach((b,i)=>b.classList.toggle('on',i===SI&&SP>0&&SP<1));
  curYear=scenes[clamp(SI,0,N-1)].dataset.y;
  // canvas fades out after the story
  const end=top+st.offsetHeight-innerHeight; canvasAlpha=clamp(1-(y-end)/(innerHeight*.5)); cv.style.opacity=canvasAlpha;
 }
-dots.forEach(b=>b.onclick=()=>{const {top,len}=storyRange();scrollTo(top+len*(+b.dataset.i)/(N-1))});
+dots.forEach(b=>b.onclick=()=>{const {top,len}=storyRange();lastIdx=+b.dataset.i;scrollTo(top+len*(+b.dataset.i)/(N-1))});
 // snap to nearest scene when scrolling stops inside the story
 let idleT=null;
 function idle(){clearTimeout(idleT);idleT=setTimeout(()=>{const {top,len}=storyRange(),y=scrollY;if(y<top-innerHeight*.5||y>top+len+innerHeight*.2)return;
  if(y<top){ if(y>innerHeight*.35) scrollTo(top); return }
  if(y>top+len) return;
- const target=top+len*Math.round(clamp((y-top)/len)*(N-1))/(N-1);if(Math.abs(target-y)>6)scrollTo(target)},reduce?99999:170)}
+ const f=clamp((y-top)/len)*(N-1);let idx=f-lastIdx>.12?Math.ceil(f):lastIdx-f>.12?Math.floor(f):Math.round(f);idx=clamp(idx,0,N-1);lastIdx=idx;
+ const target=top+len*idx/(N-1);if(Math.abs(target-y)>6)scrollTo(target)},reduce?99999:150)}
+let lastIdx=0;
 if(!reduce) addEventListener('scroll',()=>{if(!lenis){story();idle()}},{passive:true});
 addEventListener('resize',story);
 

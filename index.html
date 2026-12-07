@@ -350,7 +350,7 @@ footer a{text-decoration:none}
 @media (max-width:560px){.hero .wrap{padding-top:270px}.hero{align-items:flex-start}.bento{grid-template-columns:1fr}.b1,.b2,.b3,.b4,.b5,.b6,.b7{grid-column:auto}.stats .grid{grid-template-columns:1fr 1fr}section.sec{padding:84px 0}}
 @media (prefers-reduced-motion:reduce){.story{height:auto}.stage{position:static;height:auto}.scene{position:relative;opacity:1!important;visibility:visible;min-height:80vh}#sig{display:none}*{animation:none!important;transition:none!important}.rv,.hero h1 .w{opacity:1;transform:none}}
 </style>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" defer></script>
+<script src="assets/js/lenis.min.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#work">프로젝트로 바로가기</a>
@@ -796,21 +796,21 @@ const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)), lerp=(a,b,t)=>a+(b-a)*t, eas
 let lenis=null;
 function startLenis(){ if(reduce||!window.Lenis||lenis) return;
  lenis=new Lenis({lerp:.085,wheelMultiplier:.9,anchors:true});
- lenis.on('scroll',()=>{onScroll();story();idle()});
+ lenis.on('scroll',()=>{onScroll();story()});
  (function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now());
 }
 addEventListener('load',startLenis); setTimeout(startLenis,1500);
-const scrollTo=(y)=>lenis?lenis.scrollTo(y,{duration:1.1,easing:ease}):scrollTo2(y); function scrollTo2(y){window.scrollTo({top:y,behavior:reduce?'auto':'smooth'})}
+let snapping=false,snapUntil=0;const scrollTo=(y)=>{snapping=true;snapUntil=performance.now()+1600;if(lenis)lenis.scrollTo(y,{duration:1.05,easing:ease,onComplete:()=>{snapping=false}});else{scrollTo2(y);setTimeout(()=>snapping=false,900)}}; function scrollTo2(y){window.scrollTo({top:y,behavior:reduce?'auto':'smooth'})}
 
 // story
 const st=document.getElementById('story'),scenes=[...st.querySelectorAll('.scene')],N=scenes.length,dots=[...st.querySelectorAll('.sdots button')];
-const heroWrap=document.getElementById('heroWrap'),cue=document.querySelector('.scrollcue'),rackCells=[...st.querySelectorAll('.rack i')],rn=st.querySelector('[data-rn]');
+const hint=st.querySelector('.shint'),heroWrap=document.getElementById('heroWrap'),cue=document.querySelector('.scrollcue'),rackCells=[...st.querySelectorAll('.rack i')],rn=st.querySelector('[data-rn]');
 let SP=0,SI=0,heroT=0,canvasAlpha=1,curYear='2007';
 function storyRange(){const top=st.offsetTop,len=st.offsetHeight-innerHeight;return{top,len}}
 function story(){
  const y=scrollY,{top,len}=storyRange();
  heroT=clamp(y/(innerHeight*.9));
- heroWrap.style.transform=`translateY(${-heroT*140}px)`;heroWrap.style.opacity=1-heroT*1.15;cue.style.opacity=1-heroT*3;
+ heroWrap.style.transform=`translateY(${heroT*innerHeight*.55}px) scale(${1-heroT*.05})`;heroWrap.style.opacity=clamp(1-heroT*1.35);cue.style.opacity=clamp(1-heroT*3);
  SP=clamp((y-top)/len);
  const f=SP*(N-1); SI=Math.round(f);
  scenes.forEach((sc,i)=>{const d=f-i,ad=Math.abs(d);let o=clamp(1-ad*1.7);
@@ -826,21 +826,28 @@ function story(){
   if(i===3){sc.querySelector('.d1').style.transform=`translateY(${(1-L)*40}px) rotate(${(1-L)*-3}deg)`;sc.querySelector('.d2').style.transform=`translate(${(1-clamp(L*2))*120}px,${(1-L)*60}px) rotate(${(1-L)*4}deg)`}
   if(i===4){const q=clamp(L*2);[['.p1',-1],['.p2',0],['.p3',1]].forEach(([c,s])=>{sc.querySelector(c).style.transform=`translate(calc(-50% + ${s*q*125}%),calc(-50% + ${Math.abs(s)*q*8}%)) rotate(${s*q*9}deg)`})}
  });
- dots.forEach((b,i)=>b.classList.toggle('on',i===SI&&SP>0&&SP<1));
+ dots.forEach((b,i)=>b.classList.toggle('on',i===SI&&y>=top-innerHeight*.3));hint.style.opacity=SP>.9?0:1;
  curYear=scenes[clamp(SI,0,N-1)].dataset.y;
  // canvas fades out after the story
  const end=top+st.offsetHeight-innerHeight; canvasAlpha=clamp(1-(y-end)/(innerHeight*.5)); cv.style.opacity=canvasAlpha;
 }
-dots.forEach(b=>b.onclick=()=>{const {top,len}=storyRange();lastIdx=+b.dataset.i;scrollTo(top+len*(+b.dataset.i)/(N-1))});
-// snap to nearest scene when scrolling stops inside the story
-let idleT=null;
-function idle(){clearTimeout(idleT);idleT=setTimeout(()=>{const {top,len}=storyRange(),y=scrollY;if(y<top-innerHeight*.5||y>top+len+innerHeight*.2)return;
- if(y<top){ if(y>innerHeight*.35) scrollTo(top); return }
- if(y>top+len) return;
- const f=clamp((y-top)/len)*(N-1);let idx=f-lastIdx>.12?Math.ceil(f):lastIdx-f>.12?Math.floor(f):Math.round(f);idx=clamp(idx,0,N-1);lastIdx=idx;
- const target=top+len*idx/(N-1);if(Math.abs(target-y)>6)scrollTo(target)},reduce?99999:150)}
-let lastIdx=0;
-if(!reduce) addEventListener('scroll',()=>{if(!lenis){story();idle()}},{passive:true});
+dots.forEach(b=>b.onclick=()=>{const p=snapPts();lastSnap=1+(+b.dataset.i);scrollTo(p[lastSnap])});
+// snap: hero -> 5 scenes -> next section, one step per gesture
+function snapPts(){const {top,len}=storyRange();const p=[0];for(let i=0;i<N;i++)p.push(top+len*i/(N-1));p.push(st.offsetTop+st.offsetHeight-64);return p}
+let idleT=null,lastSnap=0;
+function nearestIdx(p,y){let k=0;p.forEach((v,i)=>{if(Math.abs(v-y)<Math.abs(p[k]-y))k=i});return k}
+function idle(){clearTimeout(idleT);if(reduce)return;if(snapping&&performance.now()<snapUntil)return;snapping=false;idleT=setTimeout(()=>{
+ const p=snapPts(),y=lenis?lenis.targetScroll:scrollY,last=p.length-1;
+ if(y>p[last]+8){lastSnap=last;return}
+ if(Math.abs(y-p[lastSnap])<6)return;
+ let t;
+ if(y>p[lastSnap]){let j=p.findIndex(v=>v>y-1);if(j<0)j=last;const prev=Math.max(0,j-1);t=(y-p[prev])/Math.max(1,p[j]-p[prev])>.1?j:prev}
+ else{let j=-1;p.forEach((v,i)=>{if(v<y+1)j=i});j=Math.max(0,j);const next=Math.min(last,j+1);t=(p[next]-y)/Math.max(1,p[next]-p[j])>.1?j:next}
+ lastSnap=t;if(Math.abs(p[t]-y)>4)scrollTo(p[t]);
+},130)}
+addEventListener('load',()=>{lastSnap=nearestIdx(snapPts(),scrollY)});
+addEventListener('scroll',()=>{if(!lenis)story()},{passive:true});
+if(!reduce){addEventListener('wheel',idle,{passive:true});addEventListener('touchend',idle,{passive:true});addEventListener('keyup',e=>{if(['ArrowDown','ArrowUp','PageDown','PageUp',' ','Space'].includes(e.key))idle()})}
 addEventListener('resize',story);
 
 // ===== canvas: live signal dial that follows the scroll =====

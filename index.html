@@ -68,6 +68,10 @@
   .press .d{font-size:12px;opacity:.6}.press a{color:inherit;text-decoration:none}.press a:hover{text-decoration:underline}
   .press small{display:block;opacity:.6;margin-top:2px}
   @media(max-width:900px){.badges{grid-template-columns:repeat(2,1fr)}}
+  .fields{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:28px}
+  .fields div{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:rgba(255,255,255,.02)}
+  .fields b{display:block;font-size:14px;margin-bottom:6px;color:var(--accent)}.fields span{font-size:12.5px;opacity:.75;line-height:1.5}
+  @media(max-width:900px){.fields{grid-template-columns:1fr 1fr}}
   .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
   .card b{display:block;margin-bottom:6px}
@@ -102,70 +106,22 @@
 
 <header class="hero"><div class="wrap">
   <div class="eyebrow">Service · Business Planning Portfolio</div>
-  <h1>인프라를 이해하는<br><em>플랫폼 서비스·사업 기획자</em></h1>
-  <p class="lead">IDC 2만여 대 서버 인프라 사업관리에서 시작해, 라이브 스트리밍 플랫폼 0→1 구축과 웹·앱 차세대 리뉴얼, 조직 리빌딩까지. 17년간 인프라와 서비스 양쪽에서 사업을 만들어 온 유태성입니다.</p>
+  <h1>서비스·사업 기획 17년<br><em>플랫폼을 만들고 사업을 키우는 기획자</em></h1>
+  <p class="lead">IDC 인프라 사업관리에서 시작해 라이브 스트리밍 플랫폼 0→1 구축, 웹·앱 차세대 리뉴얼, 신규 사업·복합단지 개발 TF, 조직 리빌딩, 그리고 AI로 직접 만드는 제품까지. 지금까지 해 온 일을 분야별로 정리한 포트폴리오입니다.</p>
   <div class="stats">
     <div class="stat"><strong>17년</strong><span>서비스·사업 기획 경력</span></div>
     <div class="stat"><strong>20,000+</strong><span>IDC 호스팅 서버 관리 규모</span></div>
     <div class="stat"><strong>30만 명</strong><span>아임셀럽 연평균 시청자</span></div>
     <div class="stat"><strong>AI 1급</strong><span>인공지능(AI)전문가 자격 · 앱 직접 출시</span></div>
   </div>
+  <div class="fields">
+    <div><b>서비스 기획 · UX</b><span>플랫폼 0→1, 웹·앱 리뉴얼, 통합 앱, B2B 관리자 시스템</span></div>
+    <div><b>사업 기획 · 신규 사업</b><span>사업계획, 자회사 설립, 복합단지 개발 TF, 투자형 사업</span></div>
+    <div><b>조직 · 브랜드</b><span>UXLab 리빌딩·12명 팀 리딩, BI 리브랜딩</span></div>
+    <div><b>인프라 · 운영</b><span>IDC 사업관리·이중화, ISMS 대응, 사내 업무 시스템 구축</span></div>
+    <div><b>AI 활용 개발</b><span>AI 코딩 도구로 사내 시스템·개인 앱 직접 구축, AI 자격·교육</span></div>
+  </div>
 </div></header>
-
-<!-- SIDE PROJECTS -->
-<section id="side"><div class="wrap">
-  <div class="eyebrow">Now · 2026 · AI-built Products</div>
-  <h2>개인 프로젝트 — AI 활용 개발로 직접 출시</h2>
-  <p class="sub">기획·UX·브랜딩부터 AI 코딩 도구 기반 개발, 스토어 출시까지 직접 주도</p>
-  <div class="case">
-    <div class="card">
-      <div class="meta" style="margin-top:0"><span class="tag on">iOS · Android · Web</span><span class="tag">생활 플랫폼</span><span class="tag">바이브코딩</span></div>
-      <b style="font-size:20px">글리움 Gleaum</b>
-      <p style="margin:6px 0 12px">연인·가족과 일정·지출을 선택적으로 공유하는 관계형 생활 플랫폼 — <a href="https://www.gleaum.com" target="_blank">gleaum.com</a> · <a href="https://apps.apple.com/kr/app/id6795727692" target="_blank">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.gleaum.app" target="_blank">Google Play</a></p>
-      <ul class="list">
-        <li>개인 데이터 기본 비공개 + 선택 항목만 공유(옵트인)</li>
-        <li>카카오 로그인 · 자녀 초대 · 보호자 동의 기반 권한 관리</li>
-        <li>기기 캘린더 연동 · 생체인증 · 푸시 알림</li>
-        <li>브랜드 아이덴티티(Gleam + 글 + -ium) · 로고 디자인 시스템</li>
-      </ul>
-      <div class="shot">글리움 앱 화면<small>assets/gleaum-1.png</small></div>
-    </div>
-    <div class="card">
-      <div class="meta" style="margin-top:0"><span class="tag on">iPhone · Apple Watch</span><span class="tag">피트니스</span><span class="tag">Private by default</span></div>
-      <b style="font-size:20px">에코 Echo</b>
-      <p style="margin:6px 0 12px">러닝·걷기·라이딩·등산 GPS 경로와 페이스를 기록하는 개인 운동 앱 — <a href="https://edwin-space.github.io/echo-space/" target="_blank">서비스 페이지</a> · <a href="https://apps.apple.com/kr/app/id6795827065" target="_blank">App Store</a></p>
-      <ul class="list">
-        <li>‘어제의 나와의 메아리’ — 같은 종목 최근 기록과 실시간 페이스 비교</li>
-        <li>기록은 기기에 저장, 순위·좋아요 없는 비경쟁 설계, GPX 내보내기</li>
-        <li>Apple Watch 단독 실행 · 잠금화면 라이브 액티비티 · 위젯</li>
-        <li>기상청 예보 · Apple 건강 앱 연동</li>
-      </ul>
-      <div class="shot">에코 앱 화면<small>assets/echo-1.png</small></div>
-    </div>
-  </div>
-</div></section>
-
-<!-- CERTS -->
-<section id="certs"><div class="wrap">
-  <div class="eyebrow">Credentials · AI</div>
-  <h2>AI 자격 · 교육 이수</h2>
-  <p class="sub">2026년 취득 · 수료 — 검증 링크로 발급 여부 확인 가능</p>
-  <div class="grid3">
-    <div class="card"><b>Anthropic Claude Academy</b><p>Claude 101 · AI Fluency: Framework &amp; Foundations · Claude Code in Action · 2026.12</p><p style="margin-top:10px"><a href="https://academy.claude.com/verify/9d4da74d13f0a85b499a280808ded2d2" target="_blank">101</a> · <a href="https://academy.claude.com/verify/8fff1dffba1b7774eff9fd0dd6a0944e" target="_blank">AI Fluency</a> · <a href="https://academy.claude.com/verify/18eb4e64c96f1b0580c76aef1b482a5b" target="_blank">Claude Code</a></p></div>
-    <div class="card"><b>OpenAI Academy — Apply AI at Work Pathway</b><p>AI Foundations · Applied AI Foundations · Agents and Workflows · 2026.12</p><p style="margin-top:10px"><a href="https://oaiacademy.credential.net/e9be4f47-f7b8-4558-9886-94368ffa4441" target="_blank">검증</a></p></div>
-    <div class="card"><b>Google Skills</b><p>Introduction to Generative AI · Introduction to Large Language Models · Responsible AI: Applying AI Principles with Google Cloud · 2026.12</p></div>
-    <div class="card"><b>인공지능(AI)전문가 1급</b><p>한국자격검정평가진흥원 · 등록민간자격 · 2026.06</p></div>
-    <div class="card"><b>MCSE</b><p>Microsoft Certified Systems Engineer · 2008</p></div>
-    <div class="card"><b>한국방송통신대학교</b><p>미디어영상학과 재학 중 · 2026 –</p></div>
-  </div>
-  <div class="badges">
-    <figure class="fig"><img src="assets/certs/ai-expert-1.jpg" alt="인공지능(AI)전문가 1급 자격증"><figcaption>인공지능(AI)전문가 1급 · 2026.06</figcaption></figure>
-    <figure class="fig"><img src="assets/certs/openai-pathway.jpg" alt="OpenAI Academy Apply AI at Work Pathway 수료증"><figcaption>OpenAI Academy · Apply AI at Work · <a href="https://oaiacademy.credential.net/e9be4f47-f7b8-4558-9886-94368ffa4441" target="_blank">검증</a></figcaption></figure>
-    <figure class="fig"><img src="assets/certs/claude-101.jpg" alt="Claude 101 배지"><figcaption>Claude 101 · <a href="https://academy.claude.com/verify/9d4da74d13f0a85b499a280808ded2d2" target="_blank">검증</a></figcaption></figure>
-    <figure class="fig"><img src="assets/certs/ai-fluency.jpg" alt="AI Fluency 배지"><figcaption>AI Fluency · <a href="https://academy.claude.com/verify/8fff1dffba1b7774eff9fd0dd6a0944e" target="_blank">검증</a></figcaption></figure>
-    <figure class="fig"><img src="assets/certs/claude-code-in-action.jpg" alt="Claude Code in Action 배지"><figcaption>Claude Code in Action · <a href="https://academy.claude.com/verify/18eb4e64c96f1b0580c76aef1b482a5b" target="_blank">검증</a></figcaption></figure>
-  </div>
-</div></section>
 
 <!-- CASE : INTERNAL SYSTEMS -->
 <section id="internal"><div class="wrap">
@@ -196,8 +152,7 @@
       <ul class="list"><li>초대 기반 가입 (24시간 일회성 토큰)</li><li>로그인 + 공유별 비밀번호 2단계 다운로드 보안</li><li>비회원 일회성 링크, 보안 로그·IP 차단</li><li>기능 단위 관리자 권한(RBAC), 휴지통 보관기간 정책</li></ul></div>
     <div class="card"><b>EPMS</b><p style="margin:6px 0 10px">ENM Multi-platform Media Upload System</p>
       <ul class="list"><li>YouTube · Instagram · Facebook · TikTok 다중 업로드</li><li>유료 SaaS(Sprout Social, 월 $249~499) 대체</li><li>유료 API가 필요한 채널(X)은 UI만 구성해 비용 통제</li><li>오픈소스 코어(Postiz) + NAS·Docker</li></ul></div>
-    <div class="card"><b>service-adm</b><p style="margin:6px 0 10px">[서비스 운영 관리자 — 설명 확인 필요]</p>
-      <ul class="list"><li>[주요 기능 1]</li><li>[주요 기능 2]</li><li>[도입 효과]</li></ul></div>
+    <div class="card"><b>service-adm</b><p style="margin:6px 0 10px">서비스 운영 관리 도구 · 사내 운용 중</p></div>
   </div>
 </div></section>
 
@@ -374,7 +329,7 @@
       <ul class="list">
         <li>서비스 구조·콘텐츠 편성·수익 모델 설계 및 플랫폼 구축 총괄</li>
         <li>네이버 VLIVE <b>최초 파트너 채널</b> 개설 및 파트너 운영</li>
-        <li>오리지널 라이브 프로그램 2종 <b>‘아임셀럽’·‘라이브데이’</b> 기획 — 자체 플랫폼 + V라이브·유튜브·페이스북·네이버TV 동시 송출</li>
+        <li>오리지널 라이브 프로그램 2종 <b>‘아임셀럽’·‘라이브데이’</b> 기획 — 자체 플랫폼 + V라이브·유튜브·페이스북·네이버TV 동시 송출</li><li>그 외 오리지널 콘텐츠: 연예소녀, 연예 시사정보 ‘이슈시개’(MC 황현희)</li>
         <li>2019 펩시 콘서트, K월드페스타 온/오프라인 현장 생중계 총괄</li>
         <li>오리지널 예능 ‘일단같이가’ 제작 (TV조선 방영, 티빙 서비스)</li>
       </ul>
@@ -386,12 +341,11 @@
         <div class="kpi"><strong>최초</strong><span>네이버 VLIVE 파트너 채널</span></div>
         <div class="kpi"><strong>TV · OTT</strong><span>오리지널 예능 방영·서비스</span></div>
       </div>
-      <div class="shot">셀럽티비 서비스 화면 / 방송 캡처<small>assets/celeb-1.jpg</small></div>
     </div>
   </div>
   <div class="grid2" style="margin-top:22px">
-    <div class="card"><b>아임셀럽 (I'm Celeb)</b><p style="margin:6px 0 10px">퍼네이션(Fun+Donation) 라이브 웹예능 · 2018~2019</p>
-      <ul class="list"><li>시청자가 선물한 후원 아이템 ‘럽(Luv)’ 수익 일부를 출연 셀럽 이름으로 기부하는 구조 설계</li><li>강남 자체 스튜디오 생방송, 셀럽TMI·셀럽계모임·덕.행.시·랜덤댄스 등 고정 코너 포맷</li><li>레드벨벳·마마무·위키미키·온앤오프 등 출연, 채팅 참여자 대상 이벤트로 자체 플랫폼 유입 유도</li><li>자체 플랫폼 + V라이브·유튜브·페이스북·네이버TV 멀티채널 송출</li></ul></div>
+    <div class="card"><b>아임셀럽 (I'm Celuv)</b><p style="margin:6px 0 10px">퍼네이션(Fun+Donation) 라이브 웹예능 · 2017.04 플랫폼 런칭과 동시 시작 ~ 2019</p>
+      <ul class="list"><li>시청자가 선물한 후원 아이템 ‘럽(Luv)’ 수익 일부를 출연 셀럽 이름으로 기부하는 구조 설계 (서울시립청소녀건강센터 ‘나는 봄’)</li><li>셀럽티비 대표 프로그램 — 2017.04 첫 회 이후 2018.09 기준 60회 이상 생방송</li><li>MC 체제 운영: 박성광·이상훈 → 이상훈 1MC → 제아·이창민(2018.04~) → 이현·네이처 루(2018.10~)</li><li>강남 자체 스튜디오 생방송, 셀럽TMI·셀럽계모임·덕.행.시·랜덤댄스 고정 코너 포맷</li><li>초기 자체 홈페이지·유튜브 → V라이브 채널 연계 후 시청층 확대, 유튜브·페이스북·네이버TV·옥수수까지 멀티채널 송출</li><li>해외 스타 특집 ‘셀럽스페셜’(베트남 치푸 등) 편성</li></ul></div>
     <div class="card"><b>라이브데이 (LIVE DAY)</b><p style="margin:6px 0 10px">뮤직 토크쇼 · 2018.05 오픈 · <span style="color:var(--accent)">네이버 제작정보 기획 크레딧 등재</span></p>
       <ul class="list"><li>오프라인 공연 + 셀럽티비 생중계 결합형 라이브 공연 프로그램 기획</li><li>올림픽공원 뮤즈라이브홀, KT&amp;G 상상마당 등 공연장 회차 운영 (월간·시즌 특집 편성)</li><li>아임셀럽 MC를 라이브데이 진행에 연계 — 프로그램 간 IP·출연진 순환 구조</li><li>셀럽티비·네이버TV·페이스북·유튜브 채널 배포</li></ul>
       <figure class="fig" style="margin:14px 0 0"><img src="assets/liveday_credit.jpg" alt="네이버 검색 라이브데이 기본정보 - 기획 크레딧" style="width:100%;border-radius:10px;cursor:zoom-in" class="zoom"><figcaption style="font-size:12px;opacity:.6;margin-top:6px">네이버 검색 ‘라이브데이’ 기본정보 — 제작진 기획 크레딧</figcaption></figure></div>
@@ -413,11 +367,74 @@
 <!-- OTHER -->
 <section><div class="wrap">
   <div class="eyebrow">Also</div>
-  <h2>신규 사업 · 마케팅</h2>
+  <h2>신규 사업 · 투자 · 마케팅</h2>
   <div class="grid3" style="margin-top:28px">
     <div class="card"><b>CPA · LTV 마케팅</b><p>3분기 신규 가입자 34%(123,881명) 증가, 4분기 매출 6.9% 추가 상승</p></div>
-    <div class="card"><b>바이오 자회사 설립</b><p>루카에이아이셀 설립·협력 주도, 프로덕트 라인업·온오프라인 연계 구조 기획</p></div>
+    <div class="card"><b>바이오 신규 사업 · 자회사 설립</b><p>바이오 산업 사내 검토 → 자회사 ‘루카에이아이셀’ 설립, 비전·사업 방향 수립 (2020~2021)</p></div>
     <div class="card"><b>투자형 사업</b><p>뮤지컬 ‘여명의 눈동자’(KT 공동 투자), 송도 맥주페스티벌, K월드페스타</p></div>
+  </div>
+  <div class="card" style="margin-top:14px"><b>청라 영상·문화복합단지 ‘SOM:CITY(솜시티)’ — 개발 TF (2022~현재)</b>
+    <p style="margin:6px 0 10px">인천경제자유구역청 공모사업 · 청라국제도시 18만8천㎡ · 영상제작시설 중심 복합개발</p>
+    <ul class="list">
+      <li>2022.07 IFEZ 사업자 재공모 공고 이후 TF 참여 — 공모 사업제안 준비</li>
+      <li>‘꿈을 꾸는 사람들의 도시’ SOM:CITY 콘셉트: 블루존(영상제작시설)·레드존(실감미디어·전시·문화집객)·그린존(종사자 주거·부대시설)</li>
+      <li>2022.12 제안서 평가 최고점 → 2023.03 우선협상대상자 최종 선정 (KT·CJ ENM 참여 컨소시엄과 경쟁)</li>
+      <li>2024.09 설계용역 계약(건원·희림·근정 컨소시엄), 부산국제영화제 스폰서·스튜디오 개발 포럼</li>
+      <li>2026 외국인투자 유치(300억 규모)·글로벌 스튜디오 운영사 참여, 금융 MOU(PFV·PF 구조)</li>
+      <li>2026.10 정부 개발계획 변경안 의결 — 사업협약·실시계획 변경 등 후속 절차 진행 중</li>
+    </ul></div>
+</div></section>
+
+<!-- SIDE PROJECTS -->
+<section id="side"><div class="wrap">
+  <div class="eyebrow">Side Projects · AI-built Products</div>
+  <h2>개인 프로젝트 — AI 활용 개발로 직접 출시</h2>
+  <p class="sub">기획·UX·브랜딩부터 AI 코딩 도구 기반 개발, 스토어 출시까지 직접 주도</p>
+  <div class="case">
+    <div class="card">
+      <div class="meta" style="margin-top:0"><span class="tag on">iOS · Android · Web</span><span class="tag">생활 플랫폼</span><span class="tag">바이브코딩</span></div>
+      <b style="font-size:20px">글리움 Gleaum</b>
+      <p style="margin:6px 0 12px">연인·가족과 일정·지출을 선택적으로 공유하는 관계형 생활 플랫폼 — <a href="https://www.gleaum.com" target="_blank">gleaum.com</a> · <a href="https://apps.apple.com/kr/app/id6795727692" target="_blank">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.gleaum.app" target="_blank">Google Play</a></p>
+      <ul class="list">
+        <li>개인 데이터 기본 비공개 + 선택 항목만 공유(옵트인)</li>
+        <li>카카오 로그인 · 자녀 초대 · 보호자 동의 기반 권한 관리</li>
+        <li>기기 캘린더 연동 · 생체인증 · 푸시 알림</li>
+        <li>브랜드 아이덴티티(Gleam + 글 + -ium) · 로고 디자인 시스템</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="meta" style="margin-top:0"><span class="tag on">iPhone · Apple Watch</span><span class="tag">피트니스</span><span class="tag">Private by default</span></div>
+      <b style="font-size:20px">에코 Echo</b>
+      <p style="margin:6px 0 12px">러닝·걷기·라이딩·등산 GPS 경로와 페이스를 기록하는 개인 운동 앱 — <a href="https://edwin-space.github.io/echo-space/" target="_blank">서비스 페이지</a> · <a href="https://apps.apple.com/kr/app/id6795827065" target="_blank">App Store</a></p>
+      <ul class="list">
+        <li>‘어제의 나와의 메아리’ — 같은 종목 최근 기록과 실시간 페이스 비교</li>
+        <li>기록은 기기에 저장, 순위·좋아요 없는 비경쟁 설계, GPX 내보내기</li>
+        <li>Apple Watch 단독 실행 · 잠금화면 라이브 액티비티 · 위젯</li>
+        <li>기상청 예보 · Apple 건강 앱 연동</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- CERTS -->
+<section id="certs"><div class="wrap">
+  <div class="eyebrow">Credentials · AI</div>
+  <h2>AI 자격 · 교육 이수</h2>
+  <p class="sub">2026년 취득 · 수료 — 검증 링크로 발급 여부 확인 가능</p>
+  <div class="grid3">
+    <div class="card"><b>Anthropic Claude Academy</b><p>Claude 101 · AI Fluency: Framework &amp; Foundations · Claude Code in Action · 2026.12</p><p style="margin-top:10px"><a href="https://academy.claude.com/verify/9d4da74d13f0a85b499a280808ded2d2" target="_blank">101</a> · <a href="https://academy.claude.com/verify/8fff1dffba1b7774eff9fd0dd6a0944e" target="_blank">AI Fluency</a> · <a href="https://academy.claude.com/verify/18eb4e64c96f1b0580c76aef1b482a5b" target="_blank">Claude Code</a></p></div>
+    <div class="card"><b>OpenAI Academy — Apply AI at Work Pathway</b><p>AI Foundations · Applied AI Foundations · Agents and Workflows · 2026.12</p><p style="margin-top:10px"><a href="https://oaiacademy.credential.net/e9be4f47-f7b8-4558-9886-94368ffa4441" target="_blank">검증</a></p></div>
+    <div class="card"><b>Google Skills</b><p>Introduction to Generative AI · Introduction to Large Language Models · Responsible AI: Applying AI Principles with Google Cloud · 2026.12</p></div>
+    <div class="card"><b>인공지능(AI)전문가 1급</b><p>한국자격검정평가진흥원 · 등록민간자격 · 2026.06</p></div>
+    <div class="card"><b>MCSE</b><p>Microsoft Certified Systems Engineer · 2008</p></div>
+    <div class="card"><b>한국방송통신대학교</b><p>미디어영상학과 재학 중 · 2026 –</p></div>
+  </div>
+  <div class="badges">
+    <figure class="fig"><img src="assets/certs/ai-expert-1.jpg" alt="인공지능(AI)전문가 1급 자격증"><figcaption>인공지능(AI)전문가 1급 · 2026.06</figcaption></figure>
+    <figure class="fig"><img src="assets/certs/openai-pathway.jpg" alt="OpenAI Academy Apply AI at Work Pathway 수료증"><figcaption>OpenAI Academy · Apply AI at Work · <a href="https://oaiacademy.credential.net/e9be4f47-f7b8-4558-9886-94368ffa4441" target="_blank">검증</a></figcaption></figure>
+    <figure class="fig"><img src="assets/certs/claude-101.jpg" alt="Claude 101 배지"><figcaption>Claude 101 · <a href="https://academy.claude.com/verify/9d4da74d13f0a85b499a280808ded2d2" target="_blank">검증</a></figcaption></figure>
+    <figure class="fig"><img src="assets/certs/ai-fluency.jpg" alt="AI Fluency 배지"><figcaption>AI Fluency · <a href="https://academy.claude.com/verify/8fff1dffba1b7774eff9fd0dd6a0944e" target="_blank">검증</a></figcaption></figure>
+    <figure class="fig"><img src="assets/certs/claude-code-in-action.jpg" alt="Claude Code in Action 배지"><figcaption>Claude Code in Action · <a href="https://academy.claude.com/verify/18eb4e64c96f1b0580c76aef1b482a5b" target="_blank">검증</a></figcaption></figure>
   </div>
 </div></section>
 
@@ -431,6 +448,7 @@
     <li><span class="d">2018.07</span><a href="https://news.nate.com/view/20180727n01367" target="_blank">더이앤엠 실시간 방송 플랫폼 셀럽티비의 뮤직 토크쇼 '라이브데이'<small>티브이데일리 · 라이브데이</small></a></li>
     <li><span class="d">2018.08</span><a href="https://news.nate.com/view/20180809n39335" target="_blank">셀럽티비 웹예능 '아임 셀럽' 생방송 — 퍼네이션(럽 수익 기부) 프로그램<small>시크뉴스 · 아임셀럽</small></a></li>
     <li><span class="d">2018.10</span><a href="https://news.nate.com/view/20181025n46676" target="_blank">'라이브데이' KT&amp;G 상상마당 회차, 셀럽티비·V라이브 동시 송출<small>티브이데일리 · 라이브데이</small></a></li>
+    <li><span class="d">2018.11</span><a href="https://www.asiae.co.kr/article/2018110610414210482" target="_blank">'아임 셀럽' 셀럽스페셜 — 베트남 스타 치푸 등 출연, 셀럽티비·V라이브 송출<small>아시아경제 · 아임셀럽</small></a></li>
     <li><span class="d">2019.03</span><a href="https://www.xportsnews.com/article/1094806" target="_blank">셀럽티비 '아임셀럽' — 멀티채널(옥수수·V라이브·유튜브·페이스북·네이버TV) 송출<small>엑스포츠뉴스 · 아임셀럽</small></a></li>
     <li><span class="d">2019.05</span><a href="https://www.tenasia.co.kr/article/2019051767614" target="_blank">TV조선 × 웹예능 셀럽티비 여행 예능 '일단 같이 가' 제작발표회<small>텐아시아 · 일단 같이 가</small></a></li>
     <li><span class="d">2019.08</span><a href="https://dealsite.co.kr/articles/51350" target="_blank">THE E&amp;M, 中 바이두와 콘텐츠 공급 계약 — 셀럽TV 통해 K-POP 콘텐츠 제작<small>딜사이트 · 셀럽티비</small></a></li>

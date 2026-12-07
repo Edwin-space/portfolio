@@ -221,6 +221,26 @@ details.acc[open] summary::after{transform:rotate(45deg)}
 .certs figcaption{font-size:12.5px;margin-top:8px;color:color-mix(in srgb,var(--bg) 70%,transparent)}
 .certs figcaption a{color:var(--acc)}
 
+
+.car .strip figure .shot img{height:clamp(220px,30vw,380px);width:100%;object-fit:contain;background:var(--card)}
+.aic.wide3{grid-column:1/-1}
+.aic.wide3 ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2px 20px}
+.apps{display:grid;gap:22px;margin-top:22px}
+.app{display:grid;grid-template-columns:360px 1fr;gap:36px;align-items:center;border:1px solid color-mix(in srgb,var(--bg) 16%,transparent);border-radius:24px;padding:30px;background:color-mix(in srgb,var(--bg) 4%,transparent)}
+.ainfo .lab{font:600 11px "Inter Tight";letter-spacing:.14em;color:color-mix(in srgb,var(--bg) 50%,transparent)}
+.ainfo h3{font-size:30px;font-weight:800;letter-spacing:-.03em;margin:10px 0 10px}
+.ainfo p,.ainfo li{font-size:14.5px;color:color-mix(in srgb,var(--bg) 75%,transparent)}
+.ainfo ul{list-style:none;margin:12px 0}.ainfo li{padding:4px 0 4px 16px;position:relative}
+.ainfo li::before{content:"";position:absolute;left:0;top:.85em;width:6px;height:6px;border-radius:2px;background:var(--acc)}
+.ainfo .al{display:flex;gap:14px;flex-wrap:wrap}.ainfo .al a{color:var(--acc);text-decoration:none;font-weight:600;font-size:13px}
+.phones{padding-top:0}
+.phones .strip{gap:16px}
+.phones .strip img{flex:0 0 auto;height:420px;width:auto;border-radius:22px;scroll-snap-align:start;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.35);cursor:zoom-in;transition:transform .3s}
+.phones .strip img:hover{transform:translateY(-4px)}
+.phones .nav{top:auto;bottom:-6px}
+.phones .nav button{background:transparent;color:var(--bg);border-color:color-mix(in srgb,var(--bg) 25%,transparent)}
+.phones .src{font-size:12px;color:color-mix(in srgb,var(--bg) 50%,transparent);margin-top:14px}
+@media (max-width:960px){.app{grid-template-columns:1fr;padding:22px}.phones .strip img{height:360px}}
 /* press */
 .press{list-style:none;border-top:1px solid var(--line)}
 .press li a{display:grid;grid-template-columns:110px 1fr auto;gap:20px;align-items:center;padding:18px 6px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .25s,padding .25s}
@@ -361,6 +381,13 @@ footer a{text-decoration:none}
     <p class="subt">콘텐츠 발굴</p><ul class="pts"><li>쇼케이스, 제작발표회, 언론시사회 현장중계를 정례 편성으로 만듦</li><li>온라인 팬미팅·쇼케이스, 해외 스타 특집 등 새 포맷 시도</li></ul></div>
    </div>
   </div>
+  <div class="blk"><h4>APP</h4>
+   <div class="car"><div class="nav"><button data-dir="-1" aria-label="이전">←</button><button data-dir="1" aria-label="다음">→</button></div>
+    <div class="strip">
+     <figure><div class="shot"><img src="assets/figma/celeb_app_screens.jpg" alt="셀럽티비 앱 화면: 로그인, 더보기, 마이페이지, 방송하기" loading="lazy"></div><figcaption>셀럽티비 앱 업그레이드 화면 기획: 로그인, 더보기, 마이페이지, 방송하기</figcaption></figure>
+     <figure><div class="shot"><img src="assets/figma/celeb_app_brand.jpg" alt="셀럽티비 앱 아이콘과 스플래시" loading="lazy"></div><figcaption>앱 아이콘·스플래시·마켓 등록 이미지</figcaption></figure>
+    </div></div>
+  </div>
   <div class="blk"><h4>ORIGINALS</h4>
    <div class="cards2">
     <div class="mc"><h5>아임셀럽 I'm Celuv</h5><p class="s">퍼네이션 라이브 웹예능 · 2017.04 – 2019</p><ul class="pts"><li>시청자 후원 ‘럽’ 수익 일부를 출연 셀럽 이름으로 기부하는 구조 설계</li><li>2018.09 기준 60회 이상 생방송, 강남 자체 스튜디오</li><li>V LIVE 연계 후 유튜브·페이스북·네이버TV·옥수수까지 멀티채널 송출</li></ul></div>
@@ -390,6 +417,10 @@ footer a{text-decoration:none}
      <figure><div class="shot"><img src="assets/figma/web_cover.jpg" alt="Website Upgrade" loading="lazy"></div><figcaption>[PW/MW] Website Upgrade 화면정의서</figcaption></figure>
      <figure><div class="shot"><img src="assets/figma/app_cover.jpg" alt="Application Upgrade" loading="lazy"></div><figcaption>[APP] Application Upgrade</figcaption></figure>
      <figure><div class="shot"><img src="assets/figma/app_styleguide.jpg" alt="앱 스타일 가이드" loading="lazy"></div><figcaption>Application 스타일 가이드</figcaption></figure>
+     <figure><div class="shot"><img src="assets/figma/app_ops_flow.jpg" alt="Application 운영 Flow" loading="lazy"></div><figcaption>Application 운영 Flow: 기획부터 QA·배포, 마켓 심사까지</figcaption></figure>
+     <figure><div class="shot"><img src="assets/figma/pay_flow_iteration.jpg" alt="M Application Pay System Flow 변경 이력" loading="lazy"></div><figcaption>결제 플로우 1차(22.10) → 2차(23.05) 정책 변경 이력</figcaption></figure>
+     <figure><div class="shot"><img src="assets/figma/web_spec_overview.jpg" alt="Website Upgrade GNB·LNB·Footer 정의" loading="lazy"></div><figcaption>Website Upgrade: GNB·LNB·Footer 공통 정의서 전체</figcaption></figure>
+     <figure><div class="shot"><img src="assets/figma/popcaster_guide.jpg" alt="팝캐스터 앱 온보딩과 방송하기 가이드 화면" loading="lazy"></div><figcaption>팝캐스터(송출 앱) 리뉴얼: 온보딩·방송하기 가이드 화면정의</figcaption></figure>
      <figure><div class="shot"><img src="assets/figma/isms_cover.jpg" alt="ISMS 이슈 대응" loading="lazy"></div><figcaption>팝콘티비 v1 ISMS 이슈 대응 (2022.06)</figcaption></figure>
     </div></div>
    <details class="acc"><summary>해결 과정 보기</summary><div class="accb"><div><b>BACKGROUND</b>플랫폼별로 따로 고쳐 온 화면과 정책이 쌓여 개편 범위를 정하기 어려웠음</div><div><b>APPROACH</b>전체 과제를 한 장의 로드맵에 올리고 같은 6단계 절차, 같은 기획서 가이드로 진행</div><div><b>RESULT</b>웹·앱·송출 앱·백오피스 개편을 한 일정으로 관리, 팀 기획서 작성 기준 통일</div></div></details>
@@ -408,6 +439,7 @@ footer a{text-decoration:none}
     <ul class="pts"><li>마켓마다 버전·기능·UI가 달랐던 앱을 <b>한 빌드</b>로 합치고, 마켓 정책에 따라 기능만 제한하는 구조로 변경</li><li>마켓별 결제 수단, 콘텐츠 노출 정책 분기 설계</li><li>파트너 선택부터 로그인, 계정 찾기, 본인인증까지 이어지는 통합 로그인 플로우</li><li>린크 소개 페이지, ASP 웹 리뉴얼, 셀럽티비 앱 업그레이드와 연결</li></ul>
    </div>
    <figure class="shot" style="margin-top:22px"><img src="assets/figma/rink_flow.jpg" alt="RINK 통합 로그인 플로우" loading="lazy"></figure>
+   <figure style="margin-top:22px"><div class="shot"><img src="assets/figma/rink_rule_guide.jpg" alt="기획 용어와 표시 조건 공통 규칙" loading="lazy"></div><figcaption style="font-size:12.5px;color:var(--muted);margin-top:8px">화면정의서 공통 규칙: 확인창·경고창·토스트·표기 색상을 먼저 정의</figcaption></figure>
    <details class="acc"><summary>해결 과정 보기</summary><div class="accb"><div><b>BACKGROUND</b>파트너·마켓 수만큼 앱 버전이 늘어 업데이트 한 번에 여러 빌드를 손봐야 했음</div><div><b>APPROACH</b>기능은 하나로 만들고 마켓 정책은 설정으로 분기, 로그인은 파트너 선택 단계로 통합</div><div><b>RESULT</b>파트너를 추가해도 빌드를 늘리지 않는 구조 확보, 1차 24개 파트너 통합</div></div></details>
   </div>
  </div>
@@ -424,7 +456,15 @@ footer a{text-decoration:none}
     <div class="mc"><figure class="shot" style="margin-bottom:14px"><img src="assets/figma/shortform_cover.jpg" alt="숏폼 사업계획서" loading="lazy"></figure><h5>숏폼 사업계획 · 앱</h5><p class="s">2024.10 – 12</p><ul class="pts"><li>시장, 경쟁, 수익 모델, 마케팅, 로드맵까지 사업계획 수립</li><li>이어서 숏폼 앱 기획 1·2차</li></ul></div>
     <div class="mc"><figure class="shot" style="margin-bottom:14px"><img src="assets/figma/vvogue_cover.jpg" alt="뽀그 VVOGUE" loading="lazy"></figure><h5>뽀그 VVOGUE</h5><p class="s">2023.07 · 영상·화보 앱</p><ul class="pts"><li>앱 화면기획안 7차 개정, 관리자 화면기획</li><li>앱 디자인, 로고, 마켓 등록 이미지</li></ul></div>
    </div>
-   <figure class="shot" style="margin-top:22px"><img src="assets/figma/shortform_plan.jpg" alt="숏폼 사업계획서 구성" loading="lazy"></figure>
+  </div>
+  <div class="blk"><h4>SCREENS</h4>
+   <div class="car"><div class="nav"><button data-dir="-1" aria-label="이전">←</button><button data-dir="1" aria-label="다음">→</button></div>
+    <div class="strip">
+     <figure><div class="shot"><img src="assets/figma/shortform_plan.jpg" alt="숏폼 사업계획서 구성" loading="lazy"></div><figcaption>숏폼 사업계획서 v1.0.1 구성</figcaption></figure>
+     <figure><div class="shot"><img src="assets/figma/shortform_design.jpg" alt="숏폼 앱 디자인 구성" loading="lazy"></div><figcaption>숏폼 앱 디자인: 헤더·GNB·시청하기 화면 묶음</figcaption></figure>
+     <figure><div class="shot"><img src="assets/figma/vvogue_adm.jpg" alt="뽀그 관리자 화면기획" loading="lazy"></div><figcaption>뽀그(VVOGUE) 관리자: 카테고리 VOD 목록 화면기획</figcaption></figure>
+    </div></div>
+
   </div>
  </div>
 
@@ -521,9 +561,24 @@ footer a{text-decoration:none}
 <section class="sec ai" id="ai"><div class="wrap">
  <div class="sh rv"><div class="no">04 · AI BUILD</div><h2>문서로 끝내지 않고<br><em>직접 만들어</em> 봅니다.</h2><p>기획서를 먼저 쓰고, AI 코딩 도구로 만들고, 직접 써 보면서 고칩니다.</p></div>
  <div class="aig">
-  <div class="aic rv"><div class="lab">PERSONAL · iOS / Android</div><h3>글리움 Gleaum</h3><p>연인·가족과 일정·지출을 골라서 공유하는 생활 앱</p><ul><li>기본 비공개, 선택한 항목만 공유</li><li>캘린더 연동, 생체인증, 푸시</li></ul><p style="margin-top:12px"><a href="https://www.gleaum.com" target="_blank" rel="noopener">gleaum.com ↗</a> · <a href="https://apps.apple.com/kr/app/id6795727692" target="_blank" rel="noopener">App Store ↗</a> · <a href="https://play.google.com/store/apps/details?id=com.gleaum.app" target="_blank" rel="noopener">Google Play ↗</a></p></div>
-  <div class="aic rv d1"><div class="lab">PERSONAL · iOS / watchOS</div><h3>에코 Echo</h3><p>러닝·걷기·라이딩·등산 기록 앱. 순위 없이 지난 내 기록과만 비교</p><ul><li>Apple Watch 단독 실행, 라이브 액티비티</li><li>기상청 예보, 건강 앱 연동, GPX 내보내기</li></ul><p style="margin-top:12px"><a href="https://edwin-space.github.io/echo-space/" target="_blank" rel="noopener">서비스 페이지 ↗</a> · <a href="https://apps.apple.com/kr/app/id6795827065" target="_blank" rel="noopener">App Store ↗</a></p></div>
-  <div class="aic rv d2"><div class="lab">CERTIFICATE · 2026</div><h3>AI 자격 · 교육</h3><ul><li>인공지능(AI)전문가 1급 (2026.06)</li><li>Anthropic Claude Academy 3개 과정</li><li>OpenAI Academy Apply AI at Work</li><li>Google Skills 생성형 AI 3개 과정</li><li>한국방송통신대 미디어영상학과 재학</li></ul></div>
+  <div class="aic rv wide3"><div class="lab">CERTIFICATE · 2026</div><h3>AI 자격 · 교육</h3><ul><li>인공지능(AI)전문가 1급 (2026.06)</li><li>Anthropic Claude Academy 3개 과정</li><li>OpenAI Academy Apply AI at Work</li><li>Google Skills 생성형 AI 3개 과정</li><li>한국방송통신대 미디어영상학과 재학</li></ul></div>
+ </div>
+
+ <div class="apps">
+  <div class="app rv">
+   <div class="ainfo"><div class="lab">PERSONAL APP · iOS / Android · 2026</div><h3>글리움 Gleaum</h3>
+    <p>연인, 가족, 친구와 일정·소식을 나누면서 개인 일정과 가계부는 따로 관리하는 일상 관리 앱입니다.</p>
+    <ul><li>개인 일정과 공유 일정 구분, 필터와 알림</li><li>관계마다 분리된 공간, 멤버·역할 관리</li><li>개인 가계부는 공간 지출과 섞이지 않게 분리</li><li>기기 캘린더 연동, 라이트·다크 모드</li></ul>
+    <p class="al"><a href="https://www.gleaum.com" target="_blank" rel="noopener">gleaum.com ↗</a><a href="https://apps.apple.com/kr/app/id6795727692" target="_blank" rel="noopener">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.gleaum.app" target="_blank" rel="noopener">Google Play ↗</a></p></div>
+   <div class="car phones"><div class="nav"><button data-dir="-1" aria-label="이전">←</button><button data-dir="1" aria-label="다음">→</button></div><div class="strip"><img src="assets/apps/gleaum_01.jpg" alt="홈: 오늘 일정과 자금 흐름" loading="lazy"><img src="assets/apps/gleaum_02.jpg" alt="일정: 개인·공유 일정 구분" loading="lazy"><img src="assets/apps/gleaum_03.jpg" alt="공간: 관계별 공유 공간" loading="lazy"><img src="assets/apps/gleaum_04.jpg" alt="가계부: 개인 자금 흐름" loading="lazy"><img src="assets/apps/gleaum_05.jpg" alt="지출 기록: 일회·정기" loading="lazy"><img src="assets/apps/gleaum_06.jpg" alt="설정: 화면 모드·캘린더 연결" loading="lazy"></div><p class="src">스토어 등록 스크린샷</p></div>
+  </div>
+  <div class="app rv">
+   <div class="ainfo"><div class="lab">PERSONAL APP · iOS / watchOS · 2026</div><h3>에코 Echo</h3>
+    <p>러닝, 걷기, 라이딩, 등산을 기록하는 운동 앱입니다. 다른 사람과의 순위 대신 지난 내 기록과 비교합니다.</p>
+    <ul><li>같은 종목 최근 기록과 실시간 페이스 비교</li><li>주간 목표, ‘지난 나 넘기’ 도전</li><li>Apple Watch 단독 실행, 잠금화면 라이브 액티비티</li><li>기상청 예보, 건강 앱 연동, GPX 내보내기</li></ul>
+    <p class="al"><a href="https://edwin-space.github.io/echo-space/" target="_blank" rel="noopener">서비스 페이지 ↗</a><a href="https://apps.apple.com/kr/app/id6795827065" target="_blank" rel="noopener">App Store ↗</a></p></div>
+   <div class="car phones"><div class="nav"><button data-dir="-1" aria-label="이전">←</button><button data-dir="1" aria-label="다음">→</button></div><div class="strip"><img src="assets/apps/echo_01_home.jpg" alt="홈: 날씨와 오늘 활동" loading="lazy"><img src="assets/apps/echo_02_sport_select.jpg" alt="종목 선택" loading="lazy"><img src="assets/apps/echo_04_history.jpg" alt="기록: 요약·통계·리포트" loading="lazy"><img src="assets/apps/echo_05_challenges.jpg" alt="도전: 주간 목표와 지난 나 넘기" loading="lazy"><img src="assets/apps/echo_06_settings.jpg" alt="설정: 건강 앱·Apple Watch 연동" loading="lazy"><img src="assets/apps/echo_watch_01_start.jpg" alt="Apple Watch 시작 화면" loading="lazy"><img src="assets/apps/echo_watch_02_active.jpg" alt="Apple Watch 운동 중 화면" loading="lazy"></div><p class="src">앱 화면 · Apple Watch</p></div>
+  </div>
  </div>
  <div class="certs">
   <figure><img src="assets/certs/ai-expert-1.jpg" alt="인공지능(AI)전문가 1급" loading="lazy"><figcaption>인공지능(AI)전문가 1급 · 2026.06</figcaption></figure>
@@ -597,7 +652,7 @@ const h=location.hash.slice(1);if(tabs.some(t=>t.dataset.tab===h))openTab(h,true
 document.querySelectorAll('.car').forEach(c=>{const s=c.querySelector('.strip');c.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>s.scrollBy({left:+b.dataset.dir*s.clientWidth*.8,behavior:'smooth'}))});
 // lightbox
 const lb=document.getElementById('lb'),li=lb.querySelector('img');
-document.querySelectorAll('.shot img,.certs img').forEach(i=>i.onclick=()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')});
+document.querySelectorAll('.shot img,.certs img,.phones img').forEach(i=>i.onclick=()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')});
 lb.onclick=()=>lb.classList.remove('on');addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
 
 // hero canvas: live signal waves + particles reacting to pointer

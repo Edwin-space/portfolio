@@ -200,6 +200,7 @@ details.acc[open] summary::after{transform:rotate(45deg)}
 .job .d{font-size:14.5px;color:var(--ink2);margin-top:10px}
 .job ul.pts{margin-top:10px}
 .job ul.pts li{font-size:14px;padding-bottom:6px}
+.job.edu::before{border-style:dashed}
 
 /* AI */
 .ai{background:var(--ink);color:var(--bg)}
@@ -241,6 +242,12 @@ details.acc[open] summary::after{transform:rotate(45deg)}
 .phones .nav button{background:transparent;color:var(--bg);border-color:color-mix(in srgb,var(--bg) 25%,transparent)}
 .phones .src{font-size:12px;color:color-mix(in srgb,var(--bg) 50%,transparent);margin-top:14px}
 @media (max-width:960px){.app{grid-template-columns:1fr;padding:22px}.phones .strip img{height:360px}}
+.ccard{aspect-ratio:4/3;border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;background:linear-gradient(135deg,#1e3a8a,#0f1f4d);color:#fff;position:relative;overflow:hidden}
+.ccard::after{content:"";position:absolute;right:-30px;bottom:-30px;width:120px;height:120px;border-radius:50%;border:14px solid rgba(255,255,255,.08)}
+.ccard .k{font:600 10px "Inter Tight";letter-spacing:.16em;opacity:.65}
+.ccard b{font-size:19px;font-weight:800;line-height:1.25;margin-top:10px;letter-spacing:-.02em}
+.ccard .i{font-size:11.5px;opacity:.75;margin-top:auto;line-height:1.45}
+.ccard .y{position:absolute;right:16px;top:14px;font:600 11px "Inter Tight";opacity:.8}
 /* press */
 .press{list-style:none;border-top:1px solid var(--line)}
 .press li a{display:grid;grid-template-columns:110px 1fr auto;gap:20px;align-items:center;padding:18px 6px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .25s,padding .25s}
@@ -545,14 +552,39 @@ footer a{text-decoration:none}
 <section class="sec" id="career"><div class="wrap">
  <div class="sh rv"><div class="no">03 · CAREER</div><h2>걸어온 <em>길</em></h2></div>
  <div class="career">
-  <div class="side rv"><div class="yr"><span data-count="17">0</span><small>년</small></div><p>장비를 들여오고 관리하던 일에서 시작해, 그 자원 위에서 돌아가는 서비스와 사업을 만드는 일로 넓혀 왔습니다.</p></div>
+  <div class="side rv"><div class="yr"><span data-count="17">0</span><small>년</small></div><p>장비를 들여오고 관리하던 일에서 시작해, 광고·게임·커머스 마케팅을 거쳐 라이브 플랫폼의 서비스와 사업을 맡아 왔습니다.</p></div>
   <div class="tl2"><div class="fill" id="tlfill"></div>
-   <div class="job rv"><div class="p">2016.06 – NOW</div><h3>더이앤엠</h3><div class="r">서비스기획·UX 팀장 / UXLab 리드</div><p class="d">인터넷방송 플랫폼 팝콘티비·셀럽티비 운영사</p><ul class="pts"><li>UXLab 리빌딩, 기획·디자인 12명 팀 리딩</li><li>셀럽티비 구축과 사업 확장, 팝콘티비 전면 리뉴얼, RINK</li><li>SOM:CITY TF, 바이오 자회사 설립, 투자형 사업</li></ul></div>
-   <div class="job rv"><div class="p">2015.11 – 2016.04</div><h3>제이비케이랩</h3><div class="r">마케팅사업팀 팀장</div><p class="d">‘장봉근 아로니아’ 브랜드 마케팅, NS홈쇼핑 런칭, 자사몰·오픈마켓·브랜드관 구축</p></div>
-   <div class="job rv"><div class="p">2013.03 – 2014.01</div><h3>다음서비스</h3><div class="r">DA Service 1Lab</div><p class="d">Daum 광고 운영과 광고주 컨설팅, 키워드·미디어 광고</p></div>
-   <div class="job rv"><div class="p">2012.05 – 2013.03</div><h3>에프앤커머스</h3><div class="r">마케팅팀</div><p class="d">게임포털 PlayG 런칭, 웹 RPG ‘청산별곡’ 런칭·마케팅</p></div>
-   <div class="job rv"><div class="p">2011 – 2012</div><h3>디브컴퍼니 · 스퀘어라이브</h3><div class="r">광고 AE / 사업팀장</div><p class="d">게임·의료·보험 광고 대행, 모바일 게임 퍼블리싱</p></div>
-   <div class="job rv"><div class="p">2007.07 – 2011.04</div><h3>한와이어리스 (인터넷제국)</h3><div class="r">IDC 운영부</div><p class="d">서버 2만여 대 규모 IDC 사업관리, 분당 센터 이중화, 장비 도입 기준</p></div>
+   <div class="job rv"><div class="p">2016.06 – NOW · 10년+</div><h3>(주)더이앤엠</h3><div class="r">서비스기획·UX 팀장 (차장) / UXLab 리드</div><p class="d">인터넷방송 플랫폼 팝콘티비·셀럽티비 운영사 · 직원 90여 명</p><ul class="pts">
+    <li>서비스·사업 기획, 사업 분석·운영, 마케팅, 조직 운영 총괄</li>
+    <li>기획·디자인·영상 파트를 UXLab으로 통합 개편, 12명 리딩, 개발팀과 일정 관리</li>
+    <li>셀럽티비 신규 구축과 사업 확장 (2016.10 – 2020.01)</li>
+    <li>팝콘티비 CPA·LTV 마케팅: 분기 신규 가입자 34% 증가, 3개월 단기 집행 가입자 400%·매출 250% 상승 (2016 – 2017)</li>
+    <li>플랫폼 전면 리뉴얼, RINK 통합 앱, 신규 서비스 기획, BI 리브랜딩 (2022 – )</li>
+    <li>ISMS 의무 대상 전환 대응, 불법촬영물 유통방지·개인정보 처리방침 등 법규 대응 (2022 – )</li>
+    <li>바이오 자회사 설립, SOM:CITY TF, 투자형 사업 등 신규 사업</li>
+    <li>사내 업무 시스템 직접 구축, 그룹웨어 대체 PoC (2026)</li></ul></div>
+   <div class="job rv"><div class="p">2015.11 – 2016.04</div><h3>(주)제이비케이랩</h3><div class="r">마케팅사업팀 팀장</div><p class="d">건강기능식품 브랜드 ‘장봉근 아로니아’</p><ul class="pts">
+    <li>브랜드 마케팅 총괄: TV 광고, BTL, SNS 채널</li>
+    <li>NS홈쇼핑 런칭, 자사몰, 오픈마켓 3사, 네이버 쇼핑 브랜드관 구축</li>
+    <li>오프라인 매장 제휴, 건강기능식품 제휴처 확대</li></ul></div>
+   <div class="job rv"><div class="p">2013.03 – 2014.01</div><h3>(주)다음서비스 (현 케이앤웍스)</h3><div class="r">DA Service 1Lab 대리</div><p class="d">다음커뮤니케이션 자회사, Daum 광고 운영과 광고주 컨설팅</p><ul class="pts">
+    <li>Daum 검색광고 ‘클릭스’ CPC 캠페인·브랜드 검색 광고 운영</li>
+    <li>Daum 서비스 내 디스플레이 광고 운영과 집행 지원</li>
+    <li>검색광고 자체 플랫폼 전환(2013.01) 초기 광고주 대응</li></ul></div>
+   <div class="job rv"><div class="p">2012.05 – 2013.03</div><h3>(주)에프앤커머스</h3><div class="r">마케팅팀 대리</div><p class="d">웹하드 기반 기업의 게임 신규 사업, 게임포털 PlayG</p><ul class="pts">
+    <li>PlayG 런칭 단계부터 참여, 포털 내 제휴 서비스 운영</li>
+    <li>웹 RPG ‘청산별곡’ 비공개 테스트(2012.08)와 정식 서비스(2012.09) 런칭·마케팅, 8일 만에 3번째 서버 오픈</li>
+    <li>관계사 잉카인터넷 nProtect 홍보 기획 대행: KISA 공동 보도자료, 국내외 전시회 B2B관</li></ul></div>
+   <div class="job rv"><div class="p">2011 – 2012</div><h3>디브컴퍼니 · 스퀘어라이브 외</h3><div class="r">광고 AE / 사업팀장</div><p class="d">게임·의료·보험 광고 대행, 스타트업 모바일 게임 퍼블리싱과 정부지원사업 선정</p></div>
+   <div class="job rv"><div class="p">2007.07 – 2011.04</div><h3>(주)한와이어리스 (인터넷제국)</h3><div class="r">IDC 운영부 대리</div><p class="d">코스닥 상장 서버호스팅·IDC 사업자 (구 유비다임)</p><ul class="pts">
+    <li>분당·논현 센터 호스팅 서버 2만여 대 운영 현황 관리, 상면·전력·회선 기준 수용 계획</li>
+    <li>분당센터 개설 시 2센터 이중화, 고객사 무중단 이전용 양 센터 장비·인프라 구성</li>
+    <li>장비 도입 기준 가이드와 벤더 BMT, 상품별 표준 서버 사양 정의</li>
+    <li>장비 자산 입고·출고·회수·폐기 이력 관리, 국제 호스팅·DDoS 부가 서비스 영업 지원</li></ul></div>
+   <div class="job edu rv"><div class="p">EDUCATION · CERTIFICATE</div><h3>학력 · 자격</h3><ul class="pts">
+    <li>한국방송통신대학교 미디어영상학과 재학 (2026 – )</li>
+    <li>청원고등학교 졸업 (2004)</li>
+    <li>인공지능(AI)전문가 1급 (2026.06) · MCSE (2008)</li></ul></div>
   </div>
  </div>
 </div></section>
@@ -581,7 +613,7 @@ footer a{text-decoration:none}
   </div>
  </div>
  <div class="certs">
-  <figure><img src="assets/certs/ai-expert-1.jpg" alt="인공지능(AI)전문가 1급" loading="lazy"><figcaption>인공지능(AI)전문가 1급 · 2026.06</figcaption></figure>
+  <figure><div class="ccard"><span class="k">CERTIFICATE · LEVEL 1</span><b>인공지능(AI)<br>전문가 1급</b><span class="i">한국자격검정평가진흥원<br>등록민간자격</span><span class="y">2026.06</span></div><figcaption>인공지능(AI)전문가 1급 · 2026.06</figcaption></figure>
   <figure><img src="assets/certs/openai-pathway.jpg" alt="OpenAI Academy 수료증" loading="lazy"><figcaption>OpenAI Academy · <a href="https://oaiacademy.credential.net/e9be4f47-f7b8-4558-9886-94368ffa4441" target="_blank" rel="noopener">검증 ↗</a></figcaption></figure>
   <figure><img src="assets/certs/claude-101.jpg" alt="Claude 101" loading="lazy"><figcaption>Claude 101 · <a href="https://academy.claude.com/verify/9d4da74d13f0a85b499a280808ded2d2" target="_blank" rel="noopener">검증 ↗</a></figcaption></figure>
   <figure><img src="assets/certs/ai-fluency.jpg" alt="AI Fluency" loading="lazy"><figcaption>AI Fluency · <a href="https://academy.claude.com/verify/8fff1dffba1b7774eff9fd0dd6a0944e" target="_blank" rel="noopener">검증 ↗</a></figcaption></figure>

@@ -306,6 +306,27 @@ details.acc[open] summary::after{transform:rotate(45deg)}
 .sdots button.on{color:var(--acc)}.sdots button.on::before{background:currentColor;transform:scale(1.3)}
 .shint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:10px;letter-spacing:.3em;color:var(--muted)}
 @media (max-width:960px){.sdots{display:none}.fan{width:min(300px,84%)}.phs img{width:33%;border-width:4px;border-radius:18px}.story{height:440vh}.scene{grid-template-columns:1fr;gap:18px;padding-top:84px;align-content:center}.sv{height:38vh}.syr{font-size:84px}.st p{display:none}.sdots{right:10px}.sdots button{font-size:0;gap:0}.bscr{height:30vh}}
+.certbox{margin-top:22px;border:1px solid color-mix(in srgb,var(--bg) 16%,transparent);border-radius:24px;padding:30px;background:color-mix(in srgb,var(--bg) 4%,transparent)}
+.cbh .lab{font:600 11px "Inter Tight";letter-spacing:.14em;color:color-mix(in srgb,var(--bg) 50%,transparent)}
+.cbh h3{font-size:30px;font-weight:800;letter-spacing:-.03em;margin:10px 0 6px}
+.cbh p{font-size:14.5px;color:color-mix(in srgb,var(--bg) 70%,transparent)}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.cc{margin:0}
+.cc .th{aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#fff}
+.cc .th img{width:100%;height:100%;object-fit:cover;object-position:top;cursor:zoom-in;transition:transform .4s}
+.cc:hover .th img{transform:scale(1.04)}
+.cc .th .ccard{height:100%;aspect-ratio:auto;border-radius:0}
+.gcard{height:100%;padding:18px 20px;background:linear-gradient(135deg,#e8f0fe,#fff);color:#202124;display:flex;flex-direction:column}
+.gcard .k{font:600 10px "Inter Tight";letter-spacing:.16em;color:#1a73e8}
+.gcard ul{list-style:none;margin-top:auto;display:grid;gap:6px}
+.gcard li{font-size:13px;font-weight:600;padding-left:12px;position:relative}
+.gcard li::before{content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;border-radius:50%;background:#1a73e8}
+.cc figcaption{margin-top:12px;display:grid;gap:2px}
+.cc figcaption b{font-size:15px;font-weight:700}
+.cc figcaption span{font-size:12.5px;color:color-mix(in srgb,var(--bg) 60%,transparent)}
+.cc .cv{font-size:12.5px;font-weight:600;color:var(--acc);text-decoration:none;margin-top:4px}
+.cc .cv.off{color:color-mix(in srgb,var(--bg) 45%,transparent)}
+@media (max-width:960px){.cgrid{grid-template-columns:1fr 1fr}.certbox{padding:22px}}
 /* press */
 .press{list-style:none;border-top:1px solid var(--line)}
 .press li a{display:grid;grid-template-columns:110px 1fr auto;gap:20px;align-items:center;padding:18px 6px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .25s,padding .25s}
@@ -696,10 +717,6 @@ footer a{text-decoration:none}
 <!-- AI -->
 <section class="sec ai" id="ai"><div class="wrap">
  <div class="sh rv"><div class="no">04 · AI BUILD</div><h2>문서로 끝내지 않고<br><em>직접 만들어</em> 봅니다.</h2><p>기획서를 먼저 쓰고, AI 코딩 도구로 만들고, 직접 써 보면서 고칩니다.</p></div>
- <div class="aig">
-  <div class="aic rv wide3"><div class="lab">CERTIFICATE · 2026</div><h3>AI 자격 · 교육</h3><ul><li>인공지능(AI)전문가 1급 (2026.06)</li><li>Anthropic Claude Academy 3개 과정</li><li>OpenAI Academy Apply AI at Work</li><li>Google Skills 생성형 AI 3개 과정</li><li>한국방송통신대 미디어영상학과 재학</li></ul></div>
- </div>
-
  <div class="apps">
   <div class="app rv">
    <div class="ainfo"><div class="lab">PERSONAL APP · iOS / Android · 2026</div><h3>글리움 Gleaum</h3>
@@ -716,12 +733,16 @@ footer a{text-decoration:none}
    <div class="car phones"><div class="nav"><button data-dir="-1" aria-label="이전">←</button><button data-dir="1" aria-label="다음">→</button></div><div class="strip"><img src="assets/apps/echo_01_home.jpg" alt="홈: 날씨와 오늘 활동" loading="lazy"><img src="assets/apps/echo_02_sport_select.jpg" alt="종목 선택" loading="lazy"><img src="assets/apps/echo_04_history.jpg" alt="기록: 요약·통계·리포트" loading="lazy"><img src="assets/apps/echo_05_challenges.jpg" alt="도전: 주간 목표와 지난 나 넘기" loading="lazy"><img src="assets/apps/echo_06_settings.jpg" alt="설정: 건강 앱·Apple Watch 연동" loading="lazy"><img src="assets/apps/echo_watch_01_start.jpg" alt="Apple Watch 시작 화면" loading="lazy"><img src="assets/apps/echo_watch_02_active.jpg" alt="Apple Watch 운동 중 화면" loading="lazy"></div><p class="src">앱 화면 · Apple Watch</p></div>
   </div>
  </div>
- <div class="certs">
-  <figure><div class="ccard"><span class="k">CERTIFICATE · LEVEL 1</span><b>인공지능(AI)<br>전문가 1급</b><span class="i">한국자격검정평가진흥원<br>등록민간자격</span><span class="y">2026.06</span></div><figcaption>인공지능(AI)전문가 1급 · 2026.06</figcaption></figure>
-  <figure><img src="assets/certs/openai-pathway.jpg" alt="OpenAI Academy 수료증" loading="lazy"><figcaption>OpenAI Academy · <a href="https://oaiacademy.credential.net/e9be4f47-f7b8-4558-9886-94368ffa4441" target="_blank" rel="noopener">검증 ↗</a></figcaption></figure>
-  <figure><img src="assets/certs/claude-101.jpg" alt="Claude 101" loading="lazy"><figcaption>Claude 101 · <a href="https://academy.claude.com/verify/9d4da74d13f0a85b499a280808ded2d2" target="_blank" rel="noopener">검증 ↗</a></figcaption></figure>
-  <figure><img src="assets/certs/ai-fluency.jpg" alt="AI Fluency" loading="lazy"><figcaption>AI Fluency · <a href="https://academy.claude.com/verify/8fff1dffba1b7774eff9fd0dd6a0944e" target="_blank" rel="noopener">검증 ↗</a></figcaption></figure>
-  <figure><img src="assets/certs/claude-code-in-action.jpg" alt="Claude Code in Action" loading="lazy"><figcaption>Claude Code in Action · <a href="https://academy.claude.com/verify/18eb4e64c96f1b0580c76aef1b482a5b" target="_blank" rel="noopener">검증 ↗</a></figcaption></figure>
+ <div class="certbox rv">
+  <div class="cbh"><div class="lab">CERTIFICATE · 2026</div><h3>AI 자격 · 교육</h3><p>자격 1개와 교육 과정 7개. 검증 링크로 발급 여부를 바로 확인할 수 있습니다.</p></div>
+  <div class="cgrid">
+   <figure class="cc"><div class="th"><div class="ccard"><span class="k">CERTIFICATE · LEVEL 1</span><b>인공지능(AI)<br>전문가 1급</b><span class="i">한국자격검정평가진흥원<br>등록민간자격</span><span class="y">2026.06</span></div></div><figcaption><b>인공지능(AI)전문가 1급</b><span>한국자격검정평가진흥원 · 2026.06</span><span class="cv off">취득 · 등록민간자격</span></figcaption></figure>
+   <figure class="cc"><div class="th"><img src="assets/certs/claude-101.jpg" alt="Claude 101 배지" loading="lazy"></div><figcaption><b>Claude 101</b><span>Anthropic Claude Academy · 2026.12</span><a class="cv" href="https://academy.claude.com/verify/9d4da74d13f0a85b499a280808ded2d2" target="_blank" rel="noopener">검증 ↗</a></figcaption></figure>
+   <figure class="cc"><div class="th"><img src="assets/certs/ai-fluency.jpg" alt="AI Fluency 배지" loading="lazy"></div><figcaption><b>AI Fluency: Framework &amp; Foundations</b><span>Anthropic Claude Academy · 2026.12</span><a class="cv" href="https://academy.claude.com/verify/8fff1dffba1b7774eff9fd0dd6a0944e" target="_blank" rel="noopener">검증 ↗</a></figcaption></figure>
+   <figure class="cc"><div class="th"><img src="assets/certs/claude-code-in-action.jpg" alt="Claude Code in Action 배지" loading="lazy"></div><figcaption><b>Claude Code in Action</b><span>Anthropic Claude Academy · 2026.12</span><a class="cv" href="https://academy.claude.com/verify/18eb4e64c96f1b0580c76aef1b482a5b" target="_blank" rel="noopener">검증 ↗</a></figcaption></figure>
+   <figure class="cc"><div class="th"><img src="assets/certs/openai-pathway.jpg" alt="OpenAI Academy 수료증" loading="lazy"></div><figcaption><b>Apply AI at Work Pathway</b><span>OpenAI Academy · 2026.12</span><a class="cv" href="https://oaiacademy.credential.net/e9be4f47-f7b8-4558-9886-94368ffa4441" target="_blank" rel="noopener">검증 ↗</a></figcaption></figure>
+   <figure class="cc"><div class="th"><div class="gcard"><span class="k">GOOGLE SKILLS</span><ul><li>Introduction to Generative AI</li><li>Introduction to Large Language Models</li><li>Responsible AI</li></ul></div></div><figcaption><b>생성형 AI 과정 3개</b><span>Google Skills · 2026.12</span><span class="cv off">수료</span></figcaption></figure>
+  </div>
  </div>
 </div></section>
 
@@ -788,7 +809,7 @@ const h=location.hash.slice(1);if(tabs.some(t=>t.dataset.tab===h))openTab(h,true
 document.querySelectorAll('.car').forEach(c=>{const s=c.querySelector('.strip');c.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>s.scrollBy({left:+b.dataset.dir*s.clientWidth*.8,behavior:'smooth'}))});
 // lightbox
 const lb=document.getElementById('lb'),li=lb.querySelector('img');
-document.querySelectorAll('.shot img,.certs img,.phones img,.scr img').forEach(i=>i.onclick=()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')});
+document.querySelectorAll('.shot img,.cc .th img,.phones img,.scr img').forEach(i=>i.onclick=()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')});
 lb.onclick=()=>lb.classList.remove('on');addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
 
 // ===== scroll engine: smooth scroll + scroll-driven scenes =====

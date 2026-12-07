@@ -248,6 +248,20 @@ details.acc[open] summary::after{transform:rotate(45deg)}
 .ccard b{font-size:19px;font-weight:800;line-height:1.25;margin-top:10px;letter-spacing:-.02em}
 .ccard .i{font-size:11.5px;opacity:.75;margin-top:auto;line-height:1.45}
 .ccard .y{position:absolute;right:16px;top:14px;font:600 11px "Inter Tight";opacity:.8}
+.plogo{height:34px;width:auto;margin-bottom:14px}
+[data-theme=dark] .plogo{filter:brightness(1.15)}
+.launch{display:grid;grid-template-columns:1.05fr 1fr;gap:22px;align-items:start}
+.browser{margin:0}
+.browser .bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:var(--tab);border:1px solid var(--line);border-bottom:0;border-radius:14px 14px 0 0}
+.browser .bar i{width:10px;height:10px;border-radius:50%;background:color-mix(in srgb,var(--muted) 45%,transparent)}
+.browser .bar span{margin-left:10px;font:500 12px "Inter Tight";color:var(--muted);background:var(--card);padding:3px 12px;border-radius:999px;flex:1;max-width:240px}
+.browser .scr{height:560px;overflow:hidden;border:1px solid var(--line);border-radius:0 0 14px 14px;background:#fff;cursor:zoom-in}
+.browser .scr img{width:100%;transition:transform 7s cubic-bezier(.4,0,.2,1)}
+.browser:hover .scr img{transform:translateY(calc(-100% + 560px))}
+.browser figcaption,.lcol figcaption{font-size:12.5px;color:var(--muted);margin-top:8px}
+.lcol{display:grid;gap:18px}
+.lcol .shot img{max-height:320px;object-fit:cover;object-position:top}
+@media (max-width:960px){.launch{grid-template-columns:1fr}.browser .scr{height:420px;overflow-y:auto}.browser:hover .scr img{transform:none}}
 /* press */
 .press{list-style:none;border-top:1px solid var(--line)}
 .press li a{display:grid;grid-template-columns:110px 1fr auto;gap:20px;align-items:center;padding:18px 6px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .25s,padding .25s}
@@ -376,7 +390,7 @@ footer a{text-decoration:none}
  <!-- 01 CELEB -->
  <div class="panel on" id="p-celeb">
   <div class="ph">
-   <div><h3 class="disp">CELUV.TV</h3><p class="tl">K-POP 라이브 플랫폼 신규 구축과 사업 모델 확장</p>
+   <div><img class="plogo" src="assets/celeb/celeb_logo.png" alt="셀럽티비 CELUV.TV 로고"><h3 class="disp">CELUV.TV</h3><p class="tl">K-POP 라이브 플랫폼 신규 구축과 사업 모델 확장</p>
     <div class="links"><a href="https://vlivearchive.com/channel/D7E4E9" target="_blank" rel="noopener">V LIVE 채널 기록 ↗</a><a href="https://www.youtube.com/playlist?list=PLYThk48tOKa5FpDyIYzVWmUcduSDyUNFJ" target="_blank" rel="noopener">YouTube ↗</a></div></div>
    <dl class="info"><dt>기간</dt><dd>2016.10 – 2020.01</dd><dt>소속</dt><dd>더이앤엠</dd><dt>역할</dt><dd>플랫폼 기획, 제휴, 콘텐츠 기획</dd><dt>성과</dt><dd>V LIVE 멤버 <b>4.8만</b> · 영상 2,400여 편<br>연평균 시청자 <b>30만</b> · 공연 중계 매출 <b>+150%</b></dd><dt>범위</dt><dd class="chips"><span>플랫폼</span><span>제휴</span><span>BM</span><span>중계</span><span>오리지널</span></dd></dl>
   </div>
@@ -388,11 +402,20 @@ footer a{text-decoration:none}
     <p class="subt">콘텐츠 발굴</p><ul class="pts"><li>쇼케이스, 제작발표회, 언론시사회 현장중계를 정례 편성으로 만듦</li><li>온라인 팬미팅·쇼케이스, 해외 스타 특집 등 새 포맷 시도</li></ul></div>
    </div>
   </div>
-  <div class="blk"><h4>APP</h4>
+  <div class="blk"><h4>LAUNCH · 2017–2018</h4>
+   <div class="launch">
+    <figure class="browser"><div class="bar"><i></i><i></i><i></i><span>celuv.tv</span></div><div class="scr"><img src="assets/celeb/celeb_web_main_2018.jpg" alt="셀럽티비 웹 메인 화면 2018" loading="lazy"></div><figcaption>웹 메인 (2018.01): 스페셜 라이브, LIVE 일정, Celuv 30·UP·CLIP, 채널 순위, 파트너. 마우스를 올리면 아래로 스크롤</figcaption></figure>
+    <div class="lcol">
+     <figure><div class="shot"><img src="assets/celeb/celeb_web_vod_2018.jpg" alt="셀럽티비 웹 채널 다시보기 화면" loading="lazy"></div><figcaption>채널 다시보기·VOD 화면: 팔로우, 럽(Luv) 후원, 연속재생, HOT CLIP, 댓글</figcaption></figure>
+     <figure><div class="shot"><img src="assets/celeb/celeb_app_download.jpg" alt="셀럽티비 앱 다운로드 페이지" loading="lazy"></div><figcaption>앱 출시 안내 페이지: Android · iPhone 동시 출시</figcaption></figure>
+    </div>
+   </div>
+  </div>
+  <div class="blk"><h4>APP UPGRADE · 최신</h4>
    <div class="car"><div class="nav"><button data-dir="-1" aria-label="이전">←</button><button data-dir="1" aria-label="다음">→</button></div>
     <div class="strip">
-     <figure><div class="shot"><img src="assets/figma/celeb_app_screens.jpg" alt="셀럽티비 앱 화면: 로그인, 더보기, 마이페이지, 방송하기" loading="lazy"></div><figcaption>셀럽티비 앱 업그레이드 화면 기획: 로그인, 더보기, 마이페이지, 방송하기</figcaption></figure>
-     <figure><div class="shot"><img src="assets/figma/celeb_app_brand.jpg" alt="셀럽티비 앱 아이콘과 스플래시" loading="lazy"></div><figcaption>앱 아이콘·스플래시·마켓 등록 이미지</figcaption></figure>
+     <figure><div class="shot"><img src="assets/figma/celeb_app_screens.jpg" alt="셀럽티비 앱 화면: 로그인, 더보기, 마이페이지, 방송하기" loading="lazy"></div><figcaption>최신 앱 업그레이드 화면 기획 (UXLab): 로그인, 더보기, 마이페이지, 방송하기</figcaption></figure>
+     <figure><div class="shot"><img src="assets/figma/celeb_app_brand.jpg" alt="셀럽티비 앱 아이콘과 스플래시" loading="lazy"></div><figcaption>최신 앱 아이콘·스플래시·마켓 등록 이미지</figcaption></figure>
     </div></div>
   </div>
   <div class="blk"><h4>ORIGINALS</h4>
@@ -437,7 +460,7 @@ footer a{text-decoration:none}
  <!-- 03 RINK -->
  <div class="panel" id="p-rink">
   <div class="ph">
-   <div><h3 class="disp">RINK</h3><p class="tl">제휴 파트너 서비스용 AOS/iOS 통합 앱</p></div>
+   <div><h3 class="disp">RINK</h3><p class="tl">제휴 파트너 서비스용 AOS/iOS 통합 앱</p><div class="links"><a href="https://www.rink.kr/" target="_blank" rel="noopener">rink.kr ↗</a></div></div>
    <dl class="info"><dt>기간</dt><dd>2022.11 – 2023.07</dd><dt>역할</dt><dd>통합 구조·로그인 플로우·마켓 정책 기획</dd><dt>성과</dt><dd>1차 통합 파트너 <b>24곳</b> (2022.12)</dd><dt>범위</dt><dd class="chips"><span>Google Play</span><span>Onestore</span><span>App Store</span><span>Enterprise</span></dd></dl>
   </div>
   <div class="blk"><h4>WHAT I DID</h4>
@@ -447,6 +470,14 @@ footer a{text-decoration:none}
    </div>
    <figure class="shot" style="margin-top:22px"><img src="assets/figma/rink_flow.jpg" alt="RINK 통합 로그인 플로우" loading="lazy"></figure>
    <figure style="margin-top:22px"><div class="shot"><img src="assets/figma/rink_rule_guide.jpg" alt="기획 용어와 표시 조건 공통 규칙" loading="lazy"></div><figcaption style="font-size:12.5px;color:var(--muted);margin-top:8px">화면정의서 공통 규칙: 확인창·경고창·토스트·표기 색상을 먼저 정의</figcaption></figure>
+   </div>
+  <div class="blk"><h4>SERVICE · rink.kr</h4>
+   <div class="car"><div class="nav"><button data-dir="-1" aria-label="이전">←</button><button data-dir="1" aria-label="다음">→</button></div>
+    <div class="strip">
+     <figure><div class="shot"><img src="assets/figma/rink_site_hero.jpg" alt="린크 서비스 소개: 하나의 APP으로 모든 서비스를" loading="lazy"></div><figcaption>서비스 소개: 하나의 앱으로 모든 서비스를 이용</figcaption></figure>
+     <figure><div class="shot"><img src="assets/figma/rink_site_login.jpg" alt="린크 통합 로그인 화면" loading="lazy"></div><figcaption>통합 로그인: 가입한 서비스를 고르고 로그인 (서비스 목록은 흐리게 처리)</figcaption></figure>
+     <figure><div class="shot"><img src="assets/figma/rink_site_plus.jpg" alt="린크 플러스 앱 안내" loading="lazy"></div><figcaption>린크 플러스: 방송 시청과 결제를 한 앱에서, Android·iOS 배포</figcaption></figure>
+    </div></div>
    <details class="acc"><summary>해결 과정 보기</summary><div class="accb"><div><b>BACKGROUND</b>파트너·마켓 수만큼 앱 버전이 늘어 업데이트 한 번에 여러 빌드를 손봐야 했음</div><div><b>APPROACH</b>기능은 하나로 만들고 마켓 정책은 설정으로 분기, 로그인은 파트너 선택 단계로 통합</div><div><b>RESULT</b>파트너를 추가해도 빌드를 늘리지 않는 구조 확보, 1차 24개 파트너 통합</div></div></details>
   </div>
  </div>
@@ -684,7 +715,7 @@ const h=location.hash.slice(1);if(tabs.some(t=>t.dataset.tab===h))openTab(h,true
 document.querySelectorAll('.car').forEach(c=>{const s=c.querySelector('.strip');c.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>s.scrollBy({left:+b.dataset.dir*s.clientWidth*.8,behavior:'smooth'}))});
 // lightbox
 const lb=document.getElementById('lb'),li=lb.querySelector('img');
-document.querySelectorAll('.shot img,.certs img,.phones img').forEach(i=>i.onclick=()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')});
+document.querySelectorAll('.shot img,.certs img,.phones img,.scr img').forEach(i=>i.onclick=()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')});
 lb.onclick=()=>lb.classList.remove('on');addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
 
 // hero canvas: live signal waves + particles reacting to pointer
